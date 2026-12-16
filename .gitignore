@@ -1,0 +1,19 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Secrets / local probes
+.env
+.env.*
+.cloudflared-temp.yml
+mail/_probe/
+mail/Dockerfile.bak
+mail/railway.roundcube.toml.bak
+*.log
+mail-ssh-err.txt
+mail-ssh-out.txt
+
+# Editor
+.vscode/
+.idea/

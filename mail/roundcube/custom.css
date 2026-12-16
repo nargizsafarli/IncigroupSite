@@ -1,0 +1,41 @@
+/* İNCİ BAROCCO — Roundcube Elastic skin override */
+:root {
+  --dark-main-color: #c6a15b;
+  --dark-button-secondary: #1a1712;
+}
+
+body.task-login #layout-content {
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 108%, rgba(198, 161, 91, 0.18), transparent 65%),
+    #0b0a08 !important;
+}
+
+body.task-login .formcontainer {
+  border: 1px solid rgba(198, 161, 91, 0.35) !important;
+  background: rgba(18, 16, 12, 0.92) !important;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+body.task-login .formtitle,
+body.task-login label {
+  color: #efe7da !important;
+  letter-spacing: 0.08em;
+}
+
+#login-form .button.mainaction {
+  background: #c6a15b !important;
+  border-color: #c6a15b !important;
+  color: #0b0a08 !important;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+#topline,
+#header {
+  background: #0b0a08 !important;
+  border-bottom: 1px solid rgba(239, 231, 218, 0.12) !important;
+}
+
+#messagelist thead tr th {
+  background: #12100c !important;
+}

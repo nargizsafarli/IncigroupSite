@@ -1,0 +1,6 @@
+mail
+scripts
+*.md
+.git
+**/base-room.png
+INCI_DOMAIN_TELIMAT.pdf

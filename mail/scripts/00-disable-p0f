@@ -1,0 +1,20 @@
+#!/bin/sh
+# Disable p0f before services start (Railway blocks packet capture)
+echo "[inci-mail] patch=$(cat /etc/inci-mail-patch 2>/dev/null || echo missing)"
+cp /usr/local/bin/p0f-stub /usr/sbin/p0f 2>/dev/null || true
+cp /usr/local/bin/p0f-stub /usr/bin/p0f 2>/dev/null || true
+cp /usr/local/bin/p0f-stub /usr/sbin/p0f.orig 2>/dev/null || true
+cp /usr/local/bin/p0f-stub /usr/bin/p0f.orig 2>/dev/null || true
+cp /usr/local/bin/p0f-stub /usr/sbin/p0f.real 2>/dev/null || true
+rm -rf /etc/s6-overlay/s6-rc.d/p0f \
+  /etc/s6-overlay/s6-rc.d/user/contents.d/p0f \
+  /etc/s6/sv/p0f /etc/service/p0f /etc/services.d/p0f 2>/dev/null || true
+# Find any remaining run scripts that invoke p0f and neuter them
+find /etc -type f \( -name 'run' -o -name 'finish' \) 2>/dev/null | while read -r f; do
+  if grep -q 'p0f' "$f" 2>/dev/null; then
+    printf '%s\n' '#!/bin/sh' 'exec sleep infinity' > "$f"
+    chmod 755 "$f"
+    echo "[inci-mail] neutered $f"
+  fi
+done
+exit 0

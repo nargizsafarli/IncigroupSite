@@ -1,0 +1,11 @@
+FROM analogic/poste.io:latest
+USER root
+RUN set -eux; \
+  ls /opt/admin/bin; \
+  ls /opt/admin/src/Entity; \
+  ls /opt/admin/src/Controller | head -n 50; \
+  find /opt/admin/src -iname '*Install*' -o -iname '*Setup*' 2>/dev/null; \
+  head -n 80 /opt/admin/src/Entity/User.php 2>/dev/null || head -n 80 /opt/admin/src/Entity/Users.php 2>/dev/null || true; \
+  head -n 80 /opt/admin/src/Entity/Domain.php 2>/dev/null || true; \
+  cat /opt/admin/bin/console | head -n 5; \
+  exit 1

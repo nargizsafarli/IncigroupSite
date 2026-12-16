@@ -1,0 +1,22 @@
+# poste.io on Railway — p0f needs raw sockets which Railway blocks.
+# Stub p0f so admin (/admin) no longer 500s from repeated p0f aborts.
+FROM analogic/poste.io:latest
+
+USER root
+
+RUN set -eux; \
+  for p in /usr/sbin/p0f /usr/bin/p0f /usr/local/bin/p0f /opt/p0f/p0f; do \
+    if [ -e "$p" ] || [ -L "$p" ]; then \
+      mv "$p" "${p}.real" || true; \
+    fi; \
+  done; \
+  printf '%s\n' '#!/bin/sh' 'exec sleep infinity' > /usr/sbin/p0f; \
+  chmod 755 /usr/sbin/p0f; \
+  ln -sf /usr/sbin/p0f /usr/bin/p0f; \
+  # disable runit/supervisor p0f service if present \
+  for d in /etc/service/p0f /etc/services.d/p0f /etc/s6/sv/p0f /etc/s6-overlay/s6-rc.d/p0f; do \
+    if [ -d "$d" ]; then \
+      rm -rf "$d" || true; \
+    fi; \
+  done; \
+  find /etc -type f \( -name '*p0f*' -o -path '*/p0f/run' \) 2>/dev/null | head -n 50 || true

@@ -1,0 +1,585 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İnci Group - Xidmətlərimiz</title>
+
+    <script src="./js/theme-init.js"></script>
+
+    <link rel="stylesheet" href="./css/xidmetler.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/elaqe.css" />
+    <link rel="stylesheet" href="./css/nav.css" />
+    <link rel="stylesheet" href="./css/theme.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="site-header"></div>
+    <script src="./js/layout.js"></script>
+
+
+    <!-- XİDMƏTLƏR MƏZMUNU -->
+    <div class="inci-services-wrapper">
+
+        <!-- HERO SECTION -->
+        <section class="inci-hero">
+
+            <h1
+                class="inci-hero-title"
+                data-i18n="services.hero.title"
+            >
+                Xidmətlərimiz
+            </h1>
+
+            <p
+                class="inci-hero-subtitle"
+                data-i18n="services.hero.subtitle"
+            >
+                İnci Group olaraq xəyalınızdakı məkanları peşəkar memarlıq, tikinti və fasad həlləri ilə gerçəkləşdiririk.
+            </p>
+
+        </section>
+
+
+        <!-- FILTERS -->
+        <div class="inci-filters">
+
+            <button
+                class="inci-filter-btn active"
+                onclick="filterServices('all', this)"
+                data-i18n="services.filter.all"
+            >
+                Hamısı
+            </button>
+
+            <button
+                class="inci-filter-btn"
+                onclick="filterServices('interyer', this)"
+                data-i18n="services.filter.interior"
+            >
+                İnteryer Dizayn
+            </button>
+
+            <button
+                class="inci-filter-btn"
+                onclick="filterServices('tikinti', this)"
+                data-i18n="services.filter.exterior"
+            >
+                Eksteryer Dizayn
+            </button>
+
+            <button
+                class="inci-filter-btn"
+                onclick="filterServices('fasad', this)"
+                data-i18n="services.filter.facade"
+            >
+                Fasad Həlləri
+            </button>
+
+        </div>
+
+
+        <!-- SERVICES GRID -->
+        <div class="inci-services-grid">
+
+
+            <!-- INTERIOR DESIGN -->
+            <div class="inci-card" data-category="interyer">
+
+                <img
+                    src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800"
+                    alt="İnteryer Dizayn"
+                    class="inci-card-img"
+                >
+
+                <div class="inci-card-body">
+
+                    <h2
+                        class="inci-card-title"
+                        data-i18n="services.interior.title"
+                    >
+                        İnteryer Dizayn & Təmir
+                    </h2>
+
+                    <ul class="inci-list">
+
+                        <li data-i18n="services.interior.item1">
+                            Fərdi konseptual dizayn və 3D vizuallaşdırma
+                        </li>
+
+                        <li data-i18n="services.interior.item2">
+                            Lüks mebel, işıqlandırma və dekorasiya seçimi
+                        </li>
+
+                        <li data-i18n="services.interior.item3">
+                            A-dan Z-yə zəmanətli təmir və tamamlama işləri
+                        </li>
+
+                    </ul>
+
+                    <a href="https://wa.me/994101100781" class="inci-card-btn">
+
+                        <span data-i18n="services.learn">
+                            Ətraflı Öyrən
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- EXTERIOR DESIGN -->
+            <div class="inci-card" data-category="tikinti">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800"
+                    alt="Eksteryer Dizayn"
+                    class="inci-card-img"
+                >
+
+                <div class="inci-card-body">
+
+                    <h2
+                        class="inci-card-title"
+                        data-i18n="services.exterior.title"
+                    >
+                        Eksteryer dizayn
+                    </h2>
+
+                    <ul class="inci-list">
+
+                        <li data-i18n="services.exterior.item1">
+                            Fərdi villa, rezidens və obyektlərin eksteryer layihələndirilməsi
+                        </li>
+
+                        <li data-i18n="services.exterior.item2">
+                            3D fotorealistik vizuallaşdırma və fasad işlənməsi
+                        </li>
+
+                        <li data-i18n="services.exterior.item3">
+                            Üsluba uyğun dəqiq material seçimi və fasad smetası
+                        </li>
+
+                    </ul>
+
+                    <a href="https://wa.me/994101100781" class="inci-card-btn">
+
+                        <span data-i18n="services.learn">
+                            Ətraflı Öyrən
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- FACADE SOLUTIONS -->
+            <div class="inci-card" data-category="fasad">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800"
+                    alt="Fasad Həlləri"
+                    class="inci-card-img"
+                >
+
+                <div class="inci-card-body">
+
+                    <h2
+                        class="inci-card-title"
+                        data-i18n="services.facade.title"
+                    >
+                        Fasad Həlləri
+                    </h2>
+
+                    <ul class="inci-list">
+
+                        <li data-i18n="services.facade.item1">
+                            Aqlay, kabançik, kompozit və modern şüşə fasadlar
+                        </li>
+
+                        <li data-i18n="services.facade.item2">
+                            Fasad izolyasiyası və estetik gecə işıqlandırması
+                        </li>
+
+                        <li data-i18n="services.facade.item3">
+                            Hava şəraitinə dözümlü premium material seçimi
+                        </li>
+
+                    </ul>
+
+                    <a href="https://wa.me/994101100781" class="inci-card-btn">
+
+                        <span data-i18n="services.learn">
+                            Ətraflı Öyrən
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+            </div>
+
+
+            <!-- WHY US -->
+            <div class="inci-card inci-why-card" data-category="all">
+
+                <div class="inci-card-body">
+
+                    <h2
+                        class="inci-card-title"
+                        style="font-size: 24px;"
+                        data-i18n="services.why.title"
+                    >
+                        Niyə İnci Group?
+                    </h2>
+
+                    <ul class="inci-list" style="margin-top: 10px;">
+
+                        <li>
+                            <strong data-i18n="services.why.item1.bold">
+                                Peşəkar Heyət:
+                            </strong>
+
+                            <span data-i18n="services.why.item1.text">
+                                Təcrübəli memar və mühəndis komandası
+                            </span>
+                        </li>
+
+                        <li>
+                            <strong data-i18n="services.why.item2.bold">
+                                Dəqiq Vaxt:
+                            </strong>
+
+                            <span data-i18n="services.why.item2.text">
+                                Layihələrin müqavilə vaxtında təhvili
+                            </span>
+                        </li>
+
+                        <li>
+                            <strong data-i18n="services.why.item3.bold">
+                                Keyfiyyət Zəmanəti:
+                            </strong>
+
+                            <span data-i18n="services.why.item3.text">
+                                Yüksək standartlı materiallar
+                            </span>
+                        </li>
+
+                        <li>
+                            <strong data-i18n="services.why.item4.bold">
+                                Şəffaf Smeta:
+                            </strong>
+
+                            <span data-i18n="services.why.item4.text">
+                                Gizli xərclər olmadan dəqiq büdcə planlaması
+                            </span>
+                        </li>
+
+                    </ul>
+
+                    <a
+                       href="https://wa.me/994101100781"
+                        class="inci-card-btn"
+                        style="color:#fff;"
+                    >
+
+                        <span data-i18n="services.contact">
+                            Bizimlə Əlaqə
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- FAQ SECTION -->
+        <div class="inci-faq-container">
+
+            <h2
+                class="inci-faq-title"
+                data-i18n="services.faq.title"
+            >
+                Tez-tez Verilən Suallar
+            </h2>
+
+
+            <!-- FAQ 1 -->
+            <div class="inci-faq-item">
+
+                <div
+                    class="inci-faq-question"
+                    onclick="toggleFaq(this)"
+                >
+
+                    <span data-i18n="services.faq.q1">
+                        1. Dizayn layihəsinin hazırlanması nə qədər vaxt aparır?
+                    </span>
+
+                    <span class="faq-icon">+</span>
+
+                </div>
+
+                <div
+                    class="inci-faq-answer"
+                    data-i18n="services.faq.a1"
+                >
+                    Məkanın sahəsindən və istənilən üslubdan asılı olaraq dizayn layihəsi ortalama 15-30 gün ərzində tam hazır olur.
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 2 -->
+            <div class="inci-faq-item">
+
+                <div
+                    class="inci-faq-question"
+                    onclick="toggleFaq(this)"
+                >
+
+                    <span data-i18n="services.faq.q2">
+                        2. Təmir işlərinə zəmanət verirsinizmi?
+                    </span>
+
+                    <span class="faq-icon">+</span>
+
+                </div>
+
+                <div
+                    class="inci-faq-answer"
+                    data-i18n="services.faq.a2"
+                >
+                    Bəli, həyata keçirdiyimiz bütün təmir işlərinə rəsmi müqavilə əsasında zəmanət veririk.
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 3 -->
+            <div class="inci-faq-item">
+
+                <div
+                    class="inci-faq-question"
+                    onclick="toggleFaq(this)"
+                >
+
+                    <span data-i18n="services.faq.q3">
+                        3. Qiymətlər necə hesablanır?
+                    </span>
+
+                    <span class="faq-icon">+</span>
+
+                </div>
+
+                <div
+                    class="inci-faq-answer"
+                    data-i18n="services.faq.a3"
+                >
+                    Qiymətlər sahənin kvadratmetrinə, seçilən materialların növünə və işin mürəkkəbliyinə əsasən fərdi smeta şəklində hesablanır.
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CTA SECTION -->
+        <div class="inci-cta-box">
+
+            <h2
+                style="font-family: 'Cinzel', serif; color: var(--inci-gold); font-size: 26px; margin-bottom: 10px;"
+                data-i18n="services.cta.title"
+            >
+                Layihənizi Birlikdə Yaradaq
+            </h2>
+
+            <p
+                style="color: #ccc; max-width: 500px; margin: 0 auto 15px; font-size: 14px;"
+                data-i18n="services.cta.text"
+            >
+                İnteryer, tikinti və ya fasad işləriniz üçün pulsuz konsultasiya və smeta təklifi alın.
+            </p>
+
+            <a
+               href="https://wa.me/994101100781"
+                class="inci-cta-btn"
+                data-i18n="services.cta.button"
+            >
+                Məsləhət Alın
+            </a>
+
+        </div>
+
+    </div>
+    <!-- XİDMƏTLƏR MƏZMUNU SONU -->
+
+
+    <!-- FILTER AND FAQ JAVASCRIPT -->
+    <script>
+
+        // FILTER FUNCTION
+        function filterServices(category, btn) {
+
+            document.querySelectorAll('.inci-filter-btn').forEach(b => {
+                b.classList.remove('active');
+            });
+
+            btn.classList.add('active');
+
+            document.querySelectorAll('.inci-card').forEach(card => {
+
+                const cardCat = card.getAttribute('data-category');
+
+                if (
+                    category === 'all' ||
+                    cardCat === category ||
+                    cardCat === 'all'
+                ) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+
+            });
+
+        }
+
+
+        // FAQ ACCORDION FUNCTION
+        function toggleFaq(element) {
+
+            const answer = element.nextElementSibling;
+            const icon = element.querySelector('.faq-icon');
+
+            const isOpen = answer.style.display === 'block';
+
+            document.querySelectorAll('.inci-faq-answer').forEach(ans => {
+                ans.style.display = 'none';
+            });
+
+            document.querySelectorAll('.faq-icon').forEach(ic => {
+                ic.textContent = '+';
+            });
+
+            if (!isOpen) {
+
+                answer.style.display = 'block';
+                icon.textContent = '−';
+
+            }
+
+        }
+
+    </script>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer__inner">
+
+            <div class="footer__brand">
+
+                <img
+                    src="assets/img/logo-full.png"
+                    alt="İNCİ GROUP"
+                    class="footer__logo"
+                />
+
+            </div>
+
+
+            <nav class="footer__nav" aria-label="Alt naviqasiya">
+
+                <a href="#haqqimizda" data-i18n="nav.about">
+                    Haqqımızda
+                </a>
+
+                <a href="#uslublar" data-i18n="nav.styles">
+                    Üslublar
+                </a>
+
+                <a href="instagram.html">
+                    Instagram
+                </a>
+
+                <a href="#xidmetler" data-i18n="nav.services">
+                    Xidmətlər
+                </a>
+
+                <a href="#proses" data-i18n="nav.process">
+                    Proses
+                </a>
+
+                <a href="#elaqe" data-i18n="nav.contact">
+                    Əlaqə
+                </a>
+
+            </nav>
+
+
+            <div class="footer__meta">
+
+                <p>
+                    © <span id="year"></span>
+                    İnci Group MMC.
+
+                    <span data-i18n="footer.rights">
+                        Bütün hüquqlar qorunur.
+                    </span>
+                </p>
+
+                <span data-i18n="footer.city">
+                    Bakı, Azərbaycan
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- YEAR -->
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <!-- MAIN SCRIPTS -->
+    <script src="./js/i18n.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+</html>

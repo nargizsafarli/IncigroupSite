@@ -1,0 +1,54 @@
+# İNCİ BAROCCO — öz mail serverimiz + Roundcube webmail
+# Railway: hər servisi ayrıca deploy edin (mailserver + roundcube + website)
+# Cloudflare: MX / SPF / DKIM / DMARC qeydlərini MAIL_SETUP.md-ə görə bağlayın
+
+services:
+  mailserver:
+    image: ghcr.io/docker-mailserver/docker-mailserver:14.0
+    container_name: inci-mailserver
+    hostname: mail
+    domainname: ${MAIL_DOMAIN:-incibarocco.az}
+    env_file: mailserver.env
+    ports:
+      - "25:25"
+      - "143:143"
+      - "465:465"
+      - "587:587"
+      - "993:993"
+    volumes:
+      - ./data/dms/mail-data:/var/mail
+      - ./data/dms/mail-state:/var/mail-state
+      - ./data/dms/mail-logs:/var/log/mail
+      - ./data/dms/config:/tmp/docker-mailserver
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+    stop_grace_period: 1m
+    cap_add:
+      - NET_ADMIN
+    healthcheck:
+      test: "ss -lntp | grep -E ':(25|143|465|587|993)\\s' || exit 1"
+      interval: 30s
+      timeout: 10s
+      retries: 6
+
+  roundcube:
+    image: roundcube/roundcubemail:1.6.9-apache
+    container_name: inci-roundcube
+    depends_on:
+      - mailserver
+    ports:
+      - "8080:80"
+    environment:
+      ROUNDCUBEMAIL_DEFAULT_HOST: tls://mailserver
+      ROUNDCUBEMAIL_DEFAULT_PORT: 993
+      ROUNDCUBEMAIL_SMTP_SERVER: tls://mailserver
+      ROUNDCUBEMAIL_SMTP_PORT: 587
+      ROUNDCUBEMAIL_SKU_HTTPS: "true"
+      ROUNDCUBEMAIL_PLUGINS: archive,zipdownload,managesieve
+      ROUNDCUBEMAIL_UPLOAD_MAX_FILESIZE: 25M
+      ROUNDCUBEMAIL_DB_TYPE: sqlite
+    volumes:
+      - ./data/roundcube:/var/roundcube/db
+      - ./roundcube/config.inc.php:/var/roundcube/config/config.inc.php:ro
+      - ./roundcube/custom.css:/var/www/html/skins/elastic/custom.css:ro
+    restart: unless-stopped

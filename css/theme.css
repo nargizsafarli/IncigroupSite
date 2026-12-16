@@ -1,0 +1,376 @@
+/* =========================================================
+   THEME
+   Dark  = default (mövcud CSS-lər olduğu kimi qalır)
+   Light = yalnız [data-theme="light"] altında override olunur
+   Bu faylı hər səhifədə BÜTÜN digər css-lərdən SONRA qoş.
+========================================================= */
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0a08;
+  --text: #efe7da;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #faf7f2;
+  --text: #1a1713;
+
+  /* mövcud dəyişənləriniz: mətn rəngləri tünd olur */
+  --ivory: #1a1713;
+  --ivory-dim: #5c554a;
+
+  /* qızılı ağ fonda oxunsun deyə bir az tündləşir */
+  --gold: #a8812f;
+  --gold-2: #8f6b1f;
+}
+
+body {
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+[data-theme="light"] body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* =========================================================
+   TOGGLE DÜYMƏSİ
+========================================================= */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 36px;
+  height: 36px;
+  padding: 0;
+
+  border: 1px solid rgba(198, 161, 91, 0.35);
+  background: transparent;
+  color: var(--gold-2);
+
+  font-size: 14px;
+  cursor: pointer;
+
+  flex: 0 0 auto;
+  order: 0;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #000;
+}
+
+/* Dark rejimdə ☀ görünür (basanda light olur), light rejimdə 🌙 */
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-moon {
+  display: inline-block;
+}
+
+/* Mobil menyunun içindəki versiya */
+.theme-toggle--menu {
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+  padding: 14px 20px;
+
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+/* Kiçik ekranda header-də yer yoxdur → yalnız mobil menyuda qalır */
+@media (max-width: 600px) {
+  .header__right .theme-toggle {
+    display: none;
+  }
+}
+
+/* =========================================================
+   LIGHT: HEADER + MENYULAR
+========================================================= */
+
+:root[data-theme="light"] body .header,
+:root[data-theme="light"] body .header.is-scrolled,
+:root[data-theme="light"] body .header.scrolled {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom-color: rgba(168, 129, 47, 0.35);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+[data-theme="light"] .nav-dropdown__menu,
+[data-theme="light"] .language-dropdown__menu {
+  background: #fff;
+  border-color: rgba(168, 129, 47, 0.35);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme="light"] .nav-dropdown__item {
+  border-bottom-color: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="light"] .header__social,
+[data-theme="light"] .header__social-link,
+[data-theme="light"] .language-dropdown__current {
+  color: #6b6458;
+}
+
+[data-theme="light"] .mobile-menu {
+  background: #fff;
+  border-left-color: rgba(168, 129, 47, 0.3);
+  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] .mobile-menu__link,
+[data-theme="light"] .mobile-menu__styles {
+  border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================================
+   LIGHT: SƏHİFƏ BÖLMƏLƏRİ
+   Buraya səhifələrin qara qalan hissələrini əlavə edəcəksən,
+   məs:  [data-theme="light"] .some-section { background: #fff; }
+   Şəkil/video üstündəki bölmələr (hero) tünd qalmalıdır və yazısı açıq:
+   [data-theme="light"] .hero { --ivory:#efe7da; --ivory-dim:#c9c0b0; }
+========================================================= */
+
+/* =========================================================
+   LIGHT: ŞƏKİL/VİDEO HERO OLAN SƏHİFƏLƏRDƏ ŞƏFFAF HEADER
+   Aşağıdakı səhifələrdə header yuxarıda ŞƏFFAF qalır
+   (yazılar açıq), scroll edəndən sonra (.scrolled) ağ olur:
+     • <body class="page-hero"> olan səhifələr (index, fasad, haqqimizda ...)
+     • .classic-page olan səhifələr (modern, klassik, neoklassik,
+       minimalist) — bunlara sinif yazmaq LAZIM DEYİL
+========================================================= */
+
+[data-theme="light"] .page-hero .header:not(.scrolled):not(.is-scrolled),
+[data-theme="light"] body:has(.classic-page) .header:not(.scrolled):not(.is-scrolled) {
+  background: transparent;
+  border-bottom-color: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+
+  /* hero şəkli tünd olduğu üçün yazılar açıq */
+  --ivory: #efe7da;
+  --ivory-dim: #d8cfbf;
+  --gold: #c6a15b;
+  --gold-2: #e5c17c;
+}
+
+[data-theme="light"] .page-hero .header:not(.scrolled):not(.is-scrolled) .header__social,
+[data-theme="light"] body:has(.classic-page) .header:not(.scrolled):not(.is-scrolled) .header__social,
+[data-theme="light"] .page-hero .header:not(.scrolled):not(.is-scrolled) .header__social-link,
+[data-theme="light"] body:has(.classic-page) .header:not(.scrolled):not(.is-scrolled) .header__social-link,
+[data-theme="light"] .page-hero .header:not(.scrolled):not(.is-scrolled) .language-dropdown__current,
+[data-theme="light"] body:has(.classic-page) .header:not(.scrolled):not(.is-scrolled) .language-dropdown__current {
+  color: #d8cfbf;
+}
+
+/* Açılan menyular ağ qalır → onların içində yazı yenə tünd olmalıdır */
+[data-theme="light"] .page-hero .header:not(.scrolled):not(.is-scrolled) .nav-dropdown__menu,
+[data-theme="light"] body:has(.classic-page) .header:not(.scrolled):not(.is-scrolled) .nav-dropdown__menu,
+[data-theme="light"] .page-hero .header:not(.scrolled):not(.is-scrolled) .language-dropdown__menu,
+[data-theme="light"] body:has(.classic-page) .header:not(.scrolled):not(.is-scrolled) .language-dropdown__menu {
+  --ivory: #1a1713;
+  --ivory-dim: #5c554a;
+  --gold: #a8812f;
+  --gold-2: #8f6b1f;
+}
+
+/* =========================================================
+   LIGHT: KLASSİK / MODERN / NEOKLASSİK / MINIMALIST SƏHİFƏLƏRİ
+   (klassik.css-dəki .classic-page, .classic-card və s.)
+   Kartların üstündəki yazılar şəkil üstündədir → ağ qalır.
+========================================================= */
+
+[data-theme="light"] .classic-page {
+  background: #faf7f2;
+  color: #1a1713;
+}
+
+/* hero şəkil üstündədir: yazı ağ qalmalıdır */
+[data-theme="light"] .classic-hero {
+  color: #fff;
+}
+
+[data-theme="light"] .classic-models {
+  background: #faf7f2;
+}
+
+[data-theme="light"] .classic-card {
+  background: #e9e2d4;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Şəkillər light-da bir az daha canlı görünsün */
+[data-theme="light"] .slider__slide img {
+  filter: brightness(0.92) saturate(0.9);
+}
+/* =========================================================
+   LIGHT: QARA QALAN BÖLMƏLƏR
+========================================================= */
+:root[data-theme="light"] {
+  --surface: #f1ebe0;   /* alternativ bölmə fonu */
+  --card: #ffffff;
+}
+
+[data-theme="light"] .marquee   { background: var(--bg); }
+[data-theme="light"] .services  { background: var(--surface); }
+[data-theme="light"] .process   { background: var(--surface); }
+[data-theme="light"] .contact   { background: var(--bg); }
+[data-theme="light"] .step      { background: var(--card); }
+[data-theme="light"] .styles__windows { background: #e9e2d4; }
+
+/* =========================================================
+   LIGHT: Şəkil/video üstündəki bölmələr tünd-üslub qalır
+   (yazılar açıq rəngdə)
+========================================================= */
+[data-theme="light"] :is(.hero, .quoteband, .studio, .style-win, .project__overlay) {
+  --ivory: #efe7da;
+  --ivory-dim: rgba(239, 231, 218, 0.72);
+  --gold: #c6a15b;
+  --gold-2: #e4c98d;
+}
+
+/* =========================================================
+   LIGHT: Xidmətlər hover (tünd fon + açıq yazı)
+========================================================= */
+[data-theme="light"] .service__row::before { background: #1a1713; }
+[data-theme="light"] .service__row:hover .service__num,
+[data-theme="light"] .service__row:hover .service__name,
+[data-theme="light"] .service__row:hover .service__desc,
+[data-theme="light"] .service__row:hover .service__arrow { color: #efe7da; }
+
+/* =========================================================
+   LIGHT: Düymələr hover
+========================================================= */
+[data-theme="light"] .btn--gold { color: #fff; }
+[data-theme="light"] .btn--gold:hover { color: #fff; border-color: #1a1713; }
+[data-theme="light"] .btn--gold::before { background: #1a1713; }
+
+/* hero içindəki düymə əvvəlki kimi qalsın */
+[data-theme="light"] .hero .btn--gold { color: #0b0a08; }
+[data-theme="light"] .hero .btn--gold::before { background: #efe7da; }
+[data-theme="light"] .hero .btn--gold:hover { color: #0b0a08; border-color: #efe7da; }
+/* =========================================================
+   LIGHT: XƏTLƏR, KONTURLAR, SCROLLBAR
+========================================================= */
+:root[data-theme="light"] {
+  --ivory-faint: rgba(26, 23, 19, 0.16);   /* düz xətlər tünd və görünən olur */
+}
+
+/* Şəkil/video üstündəki bölmələrdə xətlər yenə açıq qalsın */
+[data-theme="light"] :is(.hero, .quoteband, .studio, .style-win, .project__overlay) {
+  --ivory-faint: rgba(239, 231, 218, 0.22);
+}
+
+/* Marquee: konturlu yazı və xətlər */
+[data-theme="light"] .marquee {
+  border-block-color: rgba(26, 23, 19, 0.18);
+}
+[data-theme="light"] .marquee__track span {
+  -webkit-text-stroke: 1px rgba(143, 107, 31, 0.9);
+}
+[data-theme="light"] .marquee__track i {
+  color: var(--gold);
+}
+
+/* Əlaqə bölməsi: birbaşa yazılmış açıq rənglər */
+[data-theme="light"] .contact__overline .line {
+  background: rgba(26, 23, 19, 0.35);
+}
+[data-theme="light"] .contact__links a {
+  border-bottom-color: rgba(26, 23, 19, 0.35);
+  opacity: 0.75;
+}
+[data-theme="light"] .contact__links a:hover {
+  border-color: rgba(26, 23, 19, 0.8);
+  opacity: 1;
+}
+
+/* Footer və bölmə başlığı xətti */
+[data-theme="light"] .footer { border-top-color: rgba(26, 23, 19, 0.18); }
+[data-theme="light"] .section-head__rule { background: rgba(26, 23, 19, 0.2); }
+
+/* Ghost düymə çərçivəsi (hero xaric) */
+[data-theme="light"] .btn--ghost { border-color: rgba(26, 23, 19, 0.3); }
+[data-theme="light"] .hero .btn--ghost { border-color: rgba(239, 231, 218, 0.4); }
+
+/* Sağdakı qara scrollbar zolağı */
+[data-theme="light"] ::-webkit-scrollbar-track { background: var(--bg); }
+[data-theme="light"] ::-webkit-scrollbar-thumb { background: #cfc6b4; }
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+html[data-theme="light"] { scrollbar-color: #cfc6b4 var(--bg); }
+/* =========================================================
+   LIGHT: ŞƏFFAF HEADER-DƏ NAV LİNKLƏRİ AÇIQ OLSUN
+========================================================= */
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled) {
+  --text: #efe7da;
+}
+
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled)
+  :is(.header__nav a, .nav-link, .nav-dropdown__trigger):not(.nav-dropdown__item) {
+  color: #efe7da;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45); /* açıq fon hissəsində də oxunsun */
+}
+
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled)
+  :is(.header__nav a, .nav-link, .nav-dropdown__trigger):not(.nav-dropdown__item):hover {
+  color: #e5c17c;
+}
+
+/* Açılan menyunun içi ağ qalır → yazı tünd */
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled) .nav-dropdown__item {
+  color: #1a1713;
+  text-shadow: none;
+}
+/* =========================================================
+   LIGHT: ŞƏFFAF HEADER-DƏ ƏLAQƏ DÜYMƏSİ
+========================================================= */
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled)
+  :is(.header__cta, .header__contact, .header__btn, .contact-btn, .btn-contact, a[href*="elaqe"]):not(.nav-dropdown__item) {
+  color: #efe7da !important;
+  border-color: rgba(229, 193, 124, 0.7) !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+}
+
+/* Düymənin içindəki span/ikon da eyni rəngdə olsun */
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled)
+  :is(.header__cta, .header__contact, .header__btn, .contact-btn, .btn-contact, a[href*="elaqe"]) * {
+  color: inherit !important;
+}
+
+/* Hover: qızılı fon, tünd yazı */
+[data-theme="light"] :is(.page-hero, body:has(.hero), body:has(.classic-page))
+  .header:not(.scrolled):not(.is-scrolled)
+  :is(.header__cta, .header__contact, .header__btn, .contact-btn, .btn-contact, a[href*="elaqe"]):hover {
+  background: #c6a15b;
+  border-color: #c6a15b !important;
+  color: #0b0a08 !important;
+  text-shadow: none;
+}

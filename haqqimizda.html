@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title data-i18n="about.title">Haqqımızda | İnci Group MMC</title>
+    <script src="./js/theme-init.js"></script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const header = document.querySelector(".header");
+
+        function handleScroll() {
+          header.classList.toggle("scrolled", window.scrollY > 15);
+        }
+
+        window.addEventListener("scroll", handleScroll);
+        handleScroll();
+      });
+    </script>
+    <link rel="stylesheet" href="./css/haqqimizda.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- <link rel="stylesheet" href="./css/elaqe.css"> -->
+    <link rel="stylesheet" href="./css/nav.css" />
+    <link rel="stylesheet" href="./css/xidmetler.css" />
+    <link rel="stylesheet" href="./css/theme.css" />
+  </head>
+
+  <body>
+    <div id="site-header"></div>
+    <script src="./js/layout.js"></script>
+
+    <section class="inci-hero">
+      <h1 class="inci-hero-title" data-i18n="about.h1">Haqqımızda</h1>
+      <p class="inci-hero-subtitle" data-i18n="services.hero.subtitle">
+        İnci Group olaraq xəyalınızdakı məkanları peşəkar memarlıq, tikinti və
+        fasad həlləri ilə gerçəkləşdiririk.
+      </p>
+    </section>
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================== -->
+
+    <section class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <!-- LEFT -->
+          <div class="about-left">
+            <div class="section-label">
+              <span></span>
+              <p data-i18n="about.label">TARİXÇƏ</p>
+            </div>
+
+            <h2>İnci Group MMC</h2>
+          </div>
+
+          <!-- RIGHT -->
+          <div class="about-content">
+            <p data-i18n-html="about.p1">
+              <strong>“İnci Group MMC”</strong> — 13 ildən artıq peşəkar
+              təcrübəyə malik, təmir-tikinti, interyer və eksteryer dizayn
+              sahələrində fəaliyyət göstərən şirkətdir. Fəaliyyətimiz boyunca
+              müasir memarlıq və dizayn yanaşmalarını yüksək keyfiyyətli icra
+              ilə birləşdirərək fərqli və funksional məkanlar yaratmışıq.
+            </p>
+
+            <p data-i18n-html="about.p2">
+              Əsas məqsədimiz müştərilərimizin arzu və gözləntilərini nəzərə
+              alaraq estetik, komfortlu və funksional məkanlar formalaşdırmaq,
+              hər layihədə mükəmməllik və keyfiyyət standartlarını qorumaqdır.
+              Dizayn və layihələndirmədən başlayaraq təmir-tikinti işlərinədək
+              kompleks həllər təqdim edirik.
+            </p>
+
+            <p data-i18n-html="about.p3">
+              İnci Group MMC olaraq hər bir layihəyə fərdi yanaşır, müasir
+              texnologiyalardan, keyfiyyətli materiallardan və peşəkar
+              komandamızın təcrübəsindən istifadə edirik. Fəaliyyətimiz ərzində
+              qazandığımız bilik və təcrübəni hər yeni layihəyə daşıyaraq
+              müştərilərimizlə etibarlı və uzunmüddətli əməkdaşlıq qurmağa davam
+              edirik.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTACT CTA
+    ========================== -->
+
+    <section class="contact-section">
+      <!-- background overlay -->
+      <div class="contact-overlay"></div>
+
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-content">
+            <span class="contact-label" data-i18n="cta.label">ƏMƏKDAŞLIQ</span>
+
+            <h2 data-i18n="cta.title">Layihəniz üçün birlikdə çalışaq</h2>
+
+            <p data-i18n="cta.text">
+              Xüsusi layihə, əməkdaşlıq və digər müraciətləriniz üçün bizimlə
+              əlaqə saxlayın.
+            </p>
+          </div>
+
+          <a
+            href="https://wa.me/994101100781"
+            class="contact-button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="cta.button">Bizimlə əlaqə saxlayın</span>
+            <span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         PROSES
+    ========================== -->
+
+    <section class="process section" id="proses">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">06</span>
+          <span class="section-head__label" data-i18n="nav.process">Proses</span>
+          <span class="section-head__rule"></span>
+        </div>
+        <h2
+          class="section-title"
+          data-split-lines
+          data-i18n-html="process.title"
+        >
+          Dörd addımda <em>açar təhvil</em>
+        </h2>
+
+        <div class="process__stack">
+          <article class="step" data-step>
+            <span class="step__num">01</span>
+            <h3 data-i18n="process.s1.title">Konsultasiya</h3>
+            <p data-i18n="process.s1.text">
+              Məkana baxış, ehtiyacların dinlənilməsi, büdcə və müddət
+              çərçivəsinin müəyyənləşdirilməsi.
+            </p>
+          </article>
+          <article class="step" data-step>
+            <span class="step__num">02</span>
+            <h3 data-i18n="process.s2.title">Konsepsiya &amp; 3D</h3>
+            <p data-i18n="process.s2.text">
+              Planlaşdırma, moodboard və fotorealistik 3D vizuallaşdırma ilə
+              təsdiq — sürprizsiz başlanğıc.
+            </p>
+          </article>
+          <article class="step" data-step>
+            <span class="step__num">03</span>
+            <h3 data-i18n="process.s3.title">Təmir &amp; təchizat</h3>
+            <p data-i18n="process.s3.text">
+              Müəllif nəzarəti altında icra: hər həftə foto-hesabat, şəffaf
+              smeta, dəqiq qrafik.
+            </p>
+          </article>
+          <article class="step" data-step>
+            <span class="step__num">04</span>
+            <h3 data-i18n="process.s4.title">Təhvil &amp; zəmanət</h3>
+            <p data-i18n="process.s4.text">
+              Yoxlama siyahısı ilə təhvil, işə və materiallara yazılı zəmanət.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <img
+            src="assets/img/logo-full.png"
+            alt="İNCİ GROUP"
+            class="footer__logo"
+          />
+        </div>
+        <nav class="footer__nav" aria-label="Alt naviqasiya">
+          <a href="#haqqimizda" data-i18n="home.f.about">Haqqımızda</a>
+          <a href="#uslublar" data-i18n="home.f.styles">Üslublar</a>
+          <a href="instagram.html">Instagram</a>
+          <a href="#xidmetler" data-i18n="home.f.services">Xidmətlər</a>
+          <a href="#layiheler" data-i18n="home.f.projects">Layihələr</a>
+          <a href="#proses" data-i18n="home.f.process">Proses</a>
+          <a href="#elaqe" data-i18n="home.f.contact">Əlaqə</a>
+        </nav>
+        <div class="footer__meta">
+          <p>
+            © <span id="year"></span> İnci Group MMC.
+            <span data-i18n="footer.rights">Bütün hüquqlar qorunur.</span>
+          </p>
+
+          <script>
+            document.getElementById("year").textContent =
+              new Date().getFullYear();
+          </script>
+          <span data-i18n="footer.city">Bakı, Azərbaycan</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

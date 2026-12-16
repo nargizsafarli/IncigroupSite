@@ -1,0 +1,339 @@
+/* Google Fonts (ana səhifə ilə eyni: Playfair Display + Jost) */
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+    --inci-bg: #0b0b0b;
+    --inci-card: #141414;
+    --inci-gold: #C5A059;
+    --inci-gold-hover: #E5C17C;
+    --inci-text: #E0E0E0;
+    --inci-muted: #999999;
+    --inci-border: rgba(197, 160, 89, 0.25);
+
+    /* Şriftlər buradan dəyişir */
+    --inci-head-font: 'Playfair Display', Georgia, serif;
+    --inci-body-font: 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.inci-services-wrapper {
+    background-color: var(--inci-bg);
+    color: var(--inci-text);
+    font-family: var(--inci-body-font);
+    line-height: 1.6;
+    padding-bottom: 60px;
+}
+
+/* 1. Hero Section */
+.inci-hero {
+    text-align: center;
+    padding: 150px 20px 40px;
+    background: radial-gradient(circle at center, #1a160e 0%, var(--inci-bg) 70%);
+}
+.inci-hero-title {
+    font-family: var(--inci-head-font);
+    font-size: 38px;
+    color: var(--inci-gold);
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.inci-hero-subtitle {
+    color: var(--inci-muted);
+    font-size: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* 2. Filter Buttons */
+.inci-filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 35px 0;
+    flex-wrap: wrap;
+    padding: 0 15px;
+}
+.inci-filter-btn {
+    background: transparent;
+    border: 1px solid var(--inci-border);
+    color: var(--inci-text);
+    padding: 10px 24px;
+    font-family: var(--inci-body-font);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+.inci-filter-btn:hover, 
+.inci-filter-btn.active {
+    background: var(--inci-gold);
+    color: #000;
+    border-color: var(--inci-gold);
+    box-shadow: 0 0 15px rgba(197, 160, 89, 0.3);
+}
+
+/* 3. Grid Layout & Cards */
+.inci-services-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Kartın Ümumi Stili və Zoom Effekti */
+.inci-card {
+    background-color: var(--inci-card);
+    border: 1px solid var(--inci-border);
+    border-radius: 4px;
+    overflow: hidden; /* Şəkil böyüyəndə kənara daşmasın deyə */
+    display: flex;
+    flex-direction: column;
+    
+    /* Hamar zoom və kölgə keçidi */
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                border-color 0.4s ease, 
+                box-shadow 0.4s ease;
+}
+
+/* Kartın Üstünə Gələndə (HOVER) - Qabağa Zoom və İşıqlanma */
+.inci-card:hover {
+    transform: scale(1.001) translateY(-6px); /* Kartı qabağa böyüdür */
+    border-color: var(--inci-gold);
+    box-shadow: 0 15px 35px rgba(197, 160, 89, 0.2); /* Qızılı rəngli lüks kölgə */
+    z-index: 2;
+}
+
+/* Şəkil Stili */
+.inci-card-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--inci-border);
+    transition: transform 0.5s ease; /* Şəkil üçün xüsusi hamar keçid */
+}
+
+/* Kartın üzərinə gələndə şəklin daxildə böyüməsi */
+.inci-card:hover .inci-card-img {
+    transform: scale(1.08); 
+}
+
+.inci-card-body {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.inci-card-title {
+    font-family: var(--inci-head-font);
+    font-size: 20px;
+    color: var(--inci-gold);
+    margin-bottom: 14px;
+}
+
+.inci-list {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.inci-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.inci-list li::before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    color: var(--inci-gold);
+    font-size: 9px;
+    top: 2px;
+}
+
+.inci-card-btn {
+    margin-top: auto;
+    align-self: flex-start;
+    color: var(--inci-gold);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+}
+.inci-card-btn:hover {
+    color: var(--inci-gold-hover);
+}
+
+.inci-why-card {
+    background: linear-gradient(135deg, #181510 0%, #0d0d0d 100%);
+    border: 1px solid var(--inci-gold);
+}
+
+/* 4. FAQ Section */
+.inci-faq-container {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+}
+.inci-faq-title {
+    text-align: center;
+    font-family: var(--inci-head-font);
+    color: var(--inci-gold);
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+.inci-faq-item {
+    background-color: var(--inci-card);
+    border: 1px solid var(--inci-border);
+    margin-bottom: 12px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.inci-faq-question {
+    padding: 16px 20px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.inci-faq-answer {
+    padding: 0 20px 16px;
+    color: var(--inci-muted);
+    font-size: 14px;
+    display: none;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 12px;
+}
+
+/* 5. CTA Section */
+.inci-cta-box {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200') center/cover;
+    border: 1px solid var(--inci-border);
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+.inci-cta-btn {
+    display: inline-block;
+    margin-top: 18px;
+    background-color: var(--inci-gold);
+    color: #000;
+    padding: 12px 34px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+.inci-cta-btn:hover {
+    background-color: var(--inci-gold-hover);
+    box-shadow: 0 0 18px rgba(197, 160, 89, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 868px) {
+    .inci-services-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .inci-hero-title { 
+        font-size: 28px; 
+    }
+}
+/* =====================================================
+   XİDMƏTLƏR SƏHİFƏSİ — LIGHT TEMA
+   Dark-a toxunmur.
+===================================================== */
+
+/* 1) Dəyişənlər: səhifə var(--inci-...) ilə yazıldığı üçün
+      çox şey avtomatik dəyişir */
+:root[data-theme="light"] {
+    --inci-bg: #faf7f2;
+    --inci-card: #ffffff;
+    --inci-gold: #8a6827;
+    --inci-gold-hover: #6b4f1b;
+    --inci-text: #2a251e;
+    --inci-muted: #6b6458;
+    --inci-border: rgba(138, 104, 39, 0.3);
+}
+
+/* 2) Sərt yazılmış rənglər */
+
+[data-theme="light"] .inci-hero {
+    background: radial-gradient(circle at center, #f1e9d8 0%, var(--inci-bg) 70%);
+}
+
+/* Filtr düymələri: qızılı fonda ağ yazı */
+[data-theme="light"] .inci-filter-btn:hover,
+[data-theme="light"] .inci-filter-btn.active {
+    color: #fff;
+    box-shadow: 0 0 15px rgba(138, 104, 39, 0.3);
+}
+
+/* Kartlar */
+[data-theme="light"] .inci-card {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="light"] .inci-card:hover {
+    box-shadow: 0 15px 35px rgba(138, 104, 39, 0.22);
+}
+
+[data-theme="light"] .inci-list li {
+    color: #4a443a;
+}
+
+[data-theme="light"] .inci-why-card {
+    background: linear-gradient(135deg, #fff7e6 0%, #ffffff 100%);
+}
+
+/* FAQ */
+[data-theme="light"] .inci-faq-question {
+    color: #1a1713;
+}
+
+[data-theme="light"] .inci-faq-answer {
+    border-top-color: rgba(0, 0, 0, 0.08);
+}
+
+/* "Niyə İnci Group?" kartındakı "Bizimlə Əlaqə" linkinin HTML-də
+   inline style="color:#fff" var, light-da ağ fonda görünməz olur.
+   Inline style-ı yalnız !important əzə bilər. */
+[data-theme="light"] .inci-why-card .inci-card-btn {
+    color: #8a6827 !important;
+}
+
+[data-theme="light"] .inci-why-card .inci-card-btn:hover {
+    color: #6b4f1b !important;
+}
+
+/* 3) CTA qutusu şəkil üstündədir və tünd örtüyü var,
+      ona görə daxilində dark dəyişənləri bərpa edirik */
+[data-theme="light"] .inci-cta-box {
+    --inci-gold: #C5A059;
+    --inci-gold-hover: #E5C17C;
+    --inci-text: #E0E0E0;
+    --inci-muted: #999999;
+    --inci-border: rgba(197, 160, 89, 0.25);
+    color: #E0E0E0;
+}
+.inci-services-wrapper {
+  overflow-x: clip;
+}

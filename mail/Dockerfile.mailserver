@@ -1,0 +1,19 @@
+FROM ghcr.io/docker-mailserver/docker-mailserver:14.0
+
+# Pre-seed one account so DMS can boot on Railway (change password after first login)
+COPY config/postfix-accounts.cf /tmp/docker-mailserver/postfix-accounts.cf
+
+ENV OVERRIDE_HOSTNAME=mail.incibarocco.az \
+    POSTMASTER_ADDRESS=postmaster@incibarocco.az \
+    ENABLE_SPAMASSASSIN=1 \
+    ENABLE_FAIL2BAN=0 \
+    ENABLE_CLAMAV=0 \
+    ENABLE_MANAGESIEVE=1 \
+    ONE_DIR=1 \
+    PERMIT_DOCKER=connected-networks \
+    ACCOUNT_PROVISIONER=FILE \
+    SSL_TYPE= \
+    LOG_LEVEL=info \
+    DMS_DEBUG=0
+
+EXPOSE 25 143 465 587 993

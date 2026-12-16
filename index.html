@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="home.title">İnciGroupDesign — İnteryer Dizayn & Təmir</title>
+  <meta name="description" content="İNCİ BAROCCO GROUP — milli və təbii rənglərin müasir təfsiri, barokko təriki ilə. Lüks interyer dizaynı, açar təhvil təmir və müəllif nəzarəti." />
+  <meta name="theme-color" content="#0b0a08" />
+  <meta property="og:title" content="İNCİ BAROCCO GROUP — İnteryer Dizayn & Təmir" />
+  <meta property="og:description" content="Milli və təbii rənglərin müasir təfsiri, barokko təriki ilə. Lüks interyer dizaynı və təmir."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="assets/img/hero.jpg" />
+   <script src="./js/theme-init.js"></script>
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <em></em>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/hero.jpg" />
+  <link rel="stylesheet" href="css/styles.css?v=7" />
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/elaqe.css" />
+    <link rel="stylesheet" href="./css/nav.css" />
+    <link rel="stylesheet" href="./css/theme.css" />
+</head>
+<body class="page-hero">
+
+  <a class="skip-link" href="#haqqimizda" data-i18n="home.skip">Məzmuna keç</a>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="logo-glow logo-glow--preloader">
+        <img class="preloader__logo logo-glow__img" src="assets/img/logo-full.png" alt="" />
+        <span class="logo-glow__shine" aria-hidden="true"></span>
+      </div>
+      <div class="preloader__count" id="preloaderCount" hidden aria-hidden="true">0</div>
+      <div class="preloader__line"><span id="preloaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot" id="cursorDot"></div>
+    <div class="cursor__ring" id="cursorRing"><span class="cursor__label" id="cursorLabel"></span></div>
+  </div>
+
+   <div id="site-header"></div>
+  <script src="./js/layout.js"></script>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media" data-hero-media>
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/img/hero.jpg" aria-hidden="true">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__veil"></div>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__stage" id="heroStage" aria-live="polite">
+          <div class="hero__slide is-active" data-hero-slide="0">
+            <h1 class="hero__phrase" data-hero-line data-i18n="home.hero.l0">Evinizin hər güşəsi xarakterinizi danışsın!
+
+            </h1>
+          </div>
+
+          <div class="hero__slide" data-hero-slide="1" aria-hidden="true">
+            <p class="hero__phrase" data-hero-line data-i18n="home.hero.l1">Bəs siz hansı hekayəni seçirsiniz?</p>
+          </div>
+
+          <div class="hero__slide" data-hero-slide="2" aria-hidden="true">
+               <p class="hero__phrase hero__phrase--choice" data-hero-line data-i18n-html="home.hero.l2">Zərif neoklassika, azad modern<br><em>yoxsa</em><br>ehtişamlı klassika?</p>
+          </div>
+
+          <div class="hero__slide" data-hero-slide="3" aria-hidden="true">
+           <p class="hero__slogan" data-signature aria-label="Hekayəni birlikdə yazaq" data-i18n-aria="home.slogan.aria" data-i18n-html="home.slogan.hero">«<span class="hero__slogan-yellow">Hekayəni</span> <em>birlikdə</em> yazaq.»</p>
+          </div>
+        </div>
+
+        <p class="hero__sub" data-hero-fade data-i18n-html="home.hero.sub">Estetika və rahatlığın müasir <em>interyerdə</em> vəhdəti !</p>
+
+        <div class="hero__actions" data-hero-fade>
+          <a href="#layiheler" class="btn btn--gold" data-magnetic><span data-i18n="home.hero.btn1">Layihələrə bax</span></a>
+        
+        </div>
+      </div>
+
+    
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee>
+        <span data-i18n-html="home.marquee1">İnteryer Dizayn <i>✦</i> Təmir &amp; Təchizat <i>✦</i> Fasad həlləri <i>✦</i> Müəllif Nəzarəti <i>✦</i> 3D Vizuallaşdırma <i>✦</i>&nbsp;</span>
+        <span data-i18n-html="home.marquee2">İnteryer Dizayn <i>✦</i> Təmir &amp; Təchizat <i>✦</i> Eksteryer Dizayn <i>✦</i> Müəllif Nəzarəti <i>✦</i> 3D Vizuallaşdırma <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- 01 HAQQIMIZDA -->
+    <section class="about section" id="haqqimizda">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">01</span>
+          <span class="section-head__label" data-i18n="home.about.label">Haqqımızda</span>
+          <span class="section-head__rule"></span>
+        </div>
+
+        <h2 class="about__statement" data-words data-i18n="home.about.statement">
+          Hər məkana özünəməxsus yanaşaraq müasir dizaynı zərif detallarla birləşdirir, estetik və zamansız interyerlər yaradırıq
+        </h2>
+
+        <div class="about__grid">
+          <figure class="about__media" data-reveal>
+            <video class="about__video" autoplay muted loop playsinline preload="metadata" poster="assets/img/project-dining.jpg" aria-label="Müasir yemək zonası — İNCİ BAROCCO layihəsi" data-i18n-aria="home.about.videoAria">
+              <source src="assets/video/about-dining.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-i18n="home.about.caption">Müasir yemək zonası — yaşayış kompleksi layihəsi</figcaption>
+          </figure>
+          <div class="about__text">
+            <p data-fade data-i18n="home.about.p1">İNCİ GROUP interyer dizaynı və təmir şirkətidir. Bizim üçün interyer sadəcə divar, döşəmə və tavan deyil — insanın hər gün yaşadığı atmosferdir.</p>
+            <p data-fade data-i18n="home.about.p2">Konsepsiyadan açar təhvil təhvillənməyə qədər bütün prosesi öz üzərimizə götürürük: layihələndirmə, 3D vizuallaşdırma, təmir, təchizat və müəllif nəzarəti.</p>
+            <div class="tk-stats">
+  <!-- Yuxarı: təcrübə -->
+  <div class="tk-hero" data-fade>
+    <span class="tk-hero__num"><span data-counter="13">0</span><sup>+</sup></span>
+    <span class="tk-hero__label" data-i18n="home.about.stat2">İllik təcrübə</span>
+  </div>
+
+  <!-- Aşağı: iki bölmə, arada ara kəsmə -->
+  <div class="tk-row">
+    <div class="tk-item" data-fade>
+      <svg class="tk-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01"/>
+      </svg>
+      <span class="tk-item__label" data-i18n="home.about.stat1">Çoxsaylı tamamlanmış layihə</span>
+    </div>
+
+    <span class="tk-divider" aria-hidden="true"></span>
+
+    <div class="tk-item" data-fade>
+      <svg class="tk-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="9" cy="8" r="3.2"/>
+        <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+        <path d="M16 5.2a3.2 3.2 0 0 1 0 5.6M18 14.3c1.8.8 3 2.6 3 4.7"/>
+      </svg>
+      <span class="tk-item__label" data-i18n="home.about.team">Peşəkar komanda heyəti</span>
+    </div>
+  </div>
+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 USLUBLAR — eyni otaq, fərqli hekayələr -->
+    <section class="styles section" id="uslublar">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">02</span>
+          <span class="section-head__label" data-i18n="home.styles.label">Dizayn üslubları</span>
+          <span class="section-head__rule"></span>
+        </div>
+
+        <div class="styles__intro">
+          <h2 class="section-title" data-split-lines data-i18n-html="home.styles.title">Evinizin hər guşəsi <em>sizin xarakterinizi</em> danışsın</h2>
+          <p class="styles__lead" data-fade>
+            <span data-i18n="home.styles.lead">Bəs siz hansı hekayəni seçirsiniz? — Zərif Neoklassika? Azad Modern? Ehtişamlı Klassika?</span>
+            <span class="styles__cta-line" data-i18n="home.styles.cta">Gəlin hekayəni birlikdə yazaq.</span>
+          </p>
+          <p class="styles__motto" data-fade aria-label="Ana şüar" data-i18n-aria="home.styles.mottoAria" data-i18n="home.styles.motto">«Hekayəni birlikdə yazaq»</p>
+        </div>
+      </div>
+
+      <div class="styles__windows" data-styles-windows>
+        <article class="style-win is-active" data-style-win data-style="neoklassika">
+          <figure class="style-win__media">
+            <img src="./assets/img/neoklassik.jpeg" alt="Eyni qonaq otağı — Neoklassika üslubu" data-i18n-alt="home.st.neo.alt" loading="lazy" />
+            <figcaption class="style-win__badge" data-i18n="home.st.neo.badge">01 · Neoklassika</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.neo.title">Neoklassika</h3>
+            <p class="style-win__slogan" data-i18n="home.st.neo.slogan">«Zəriflik və lüksü gündəlik həyatınıza daşıyın»</p>
+            <p class="style-win__info" data-i18n="home.st.neo.info">Zamansız zəriflik və müasir rahatlıq bir arada.</p>
+          </div>
+        </article>
+
+        <article class="style-win" data-style-win data-style="modern">
+          <figure class="style-win__media">
+            <img src="assets/img/modern.jpeg" alt="Eyni qonaq otağı — Modern üslub" data-i18n-alt="home.st.mod.alt" loading="lazy" />
+            <figcaption class="style-win__badge" data-i18n="home.st.mod.badge">02 · Modern</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.mod.title">Müasir üslub</h3>
+            <p class="style-win__slogan" data-i18n="home.st.mod.slogan">«Gələcəyin evini bu gündən yaşayın»</p>
+            <p class="style-win__info" data-i18n="home.st.mod.info">Sadə, funksional və iddialı — artıq detallarla vaxt itirmədən məkanını maksimum səmərəli və stil sahibi etmək istəyənlər üçün.</p>
+          </div>
+        </article>
+
+        <article class="style-win" data-style-win data-style="minimalizm">
+          <figure class="style-win__media">
+            <img src="assets/img/minimalist.jpeg" alt="Eyni qonaq otağı — Minimalizm" data-i18n-alt="home.st.min.alt" loading="lazy" />
+            <figcaption class="style-win__badge" data-i18n="home.st.min.badge">03 · Minimalizm</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.min.title">Minimalizm</h3>
+            <p class="style-win__slogan" data-i18n="home.st.min.slogan">«Sadəliyi dəbdəbəyə çevirərək müasir tərzi yaşayın»</p>
+            <p class="style-win__info" data-i18n="home.st.min.info">Az əşya, maksimum hüzur. Evinizdəki vizual səs-küyü unudun və nəfəs alan məkanlar yaradın.</p>
+          </div>
+        </article>
+
+        <article class="style-win" data-style-win data-style="skandinav">
+          <figure class="style-win__media">
+            <img src="assets/img/skandinav.jpeg" alt="Eyni qonaq otağı — Skandinav üslubu" data-i18n-alt="home.st.skan.alt" loading="lazy" />
+            <figcaption class="style-win__badge" data-i18n="home.st.skan.badge">04 · Skandinav</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.skan.title">Skandinav</h3>
+            <p class="style-win__slogan" data-i18n="home.st.skan.slogan">«Məkanınızda səmimiyyəti kəşf edin»</p>
+            <p class="style-win__info" data-i18n="home.st.skan.info">Evinizə işıq, istilik və təbiətin toxunuşunu gətirin. Günün yorğunluğunu təbii taxta tonları və yumşaq teksturalarla unudun.</p>
+          </div>
+        </article>
+
+        <article class="style-win" data-style-win data-style="klassik">
+          <figure class="style-win__media">
+            <img src="assets/img/klassika.jpeg" alt="Eyni qonaq otağı — Klassik üslub" data-i18n-alt="home.st.klas.alt" loading="lazy" />
+            <figcaption class="style-win__badge" data-i18n="home.st.klas.badge">05 · Klassika</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.klas.title">Klassika</h3>
+            <p class="style-win__slogan" data-i18n="home.st.klas.slogan">«Mənzilinizə saray dəbdəbəsi qazandırın»</p>
+            <p class="style-win__info" data-i18n="home.st.klas.info">Evi sadəcə yaşayış yeri deyil, incəsənət əsəri kimi görənlər üçün. Qızılı naxışlar, dərin elementlər, əzəmətli detallar ilə zamanın fövqündə olan bir stil.</p>
+          </div>
+        </article>
+
+        <article class="style-win" data-style-win data-style="japandi">
+          <figure class="style-win__media">
+            <img src="assets/img/japandi.jpeg" alt="Eyni qonaq otağı — Japandi üslubu" data-i18n-alt="home.st.jap.alt" loading="lazy" />
+            <figcaption class="style-win__badge" data-i18n="home.st.jap.badge">06 · Japandi</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.jap.title">Japandi</h3>
+            <p class="style-win__slogan" data-i18n="home.st.jap.slogan">«Günün yorğunluğunu qapının arxasında qoyub, hüzur dolu məkanınıza daxil olun»</p>
+            <p class="style-win__info" data-i18n="home.st.jap.info">Artıq detallardan uzaq, təbii taxta toxunuşları, alçaq və rahat mebellər ilə evinizə harmoniya qatır, məkanı geniş göstərir. Təbii materiallarla evin havasını dəyişir — zehin yormayan minimalist estetika.</p>
+          </div>
+        </article>
+
+        <article class="style-win style-win--other" data-style-win data-style="diger">
+          <figure class="style-win__media style-win__media--other">
+            <div class="style-win__mosaic" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <figcaption class="style-win__badge" data-i18n="home.st.other.badge">07 · Digər üslublar</figcaption>
+          </figure>
+          <div class="style-win__copy">
+            <h3 data-i18n="home.st.other.title">Digər üslublar</h3>
+            <p class="style-win__slogan" data-i18n="home.st.other.slogan">«Sizin hekayəniz bir üsluba sığmırsa — yenisini birlikdə yaradaq»</p>
+            <p class="style-win__info" data-i18n="home.st.other.info">Loft, Art Deco, Mediterranean və daha çoxu. Mövcud kataloqdan kənar, sizin xarakterinizə uyğun fərdi qarışıq da mümkündür.</p>
+            <a href="#elaqe" class="btn btn--ghost" data-magnetic><span data-i18n="home.st.other.btn">Öz üslubumu danışım</span></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="container">
+        <div class="styles__tabs" role="tablist" aria-label="Dizayn üslubları" data-i18n-aria="home.styles.tabsAria" data-styles-tabs>
+          <button type="button" class="styles__tab is-active" role="tab" aria-selected="true" data-style-tab="neoklassika" data-i18n="home.tab.neo">1. Neoklassika</button>
+          <button type="button" class="styles__tab" role="tab" aria-selected="false" data-style-tab="modern" data-i18n="home.tab.mod">2. Modern</button>
+          <button type="button" class="styles__tab" role="tab" aria-selected="false" data-style-tab="minimalizm" data-i18n="home.tab.min">3. Minimalizm</button>
+          <button type="button" class="styles__tab" role="tab" aria-selected="false" data-style-tab="skandinav" data-i18n="home.tab.skan">4. Skandinav</button>
+          <button type="button" class="styles__tab" role="tab" aria-selected="false" data-style-tab="klassik" data-i18n="home.tab.klas">5. Klassika</button>
+          <button type="button" class="styles__tab" role="tab" aria-selected="false" data-style-tab="japandi" data-i18n="home.tab.jap">6. Japandi</button>
+          <button type="button" class="styles__tab" role="tab" aria-selected="false" data-style-tab="diger" data-i18n="home.tab.other">7. Digər üslublar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 XIDMETLER -->
+    <section class="services section" id="xidmetler">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">03</span>
+          <span class="section-head__label" data-i18n="home.svc.label">Xidmətlər</span>
+          <span class="section-head__rule"></span>
+        </div>
+
+        <h2 class="section-title" data-split-lines data-i18n-html="home.svc.title">Başdan-sona <em>tək məsuliyyət</em></h2>
+
+        <ul class="services__list">
+          <li class="service" data-service>
+            <a href="#elaqe" class="service__row">
+              <span class="service__num">01.</span>
+              <h3 class="service__name" data-i18n="home.svc.1.name">İnteryer dizayn layihələndirməsi</h3>
+              <p class="service__desc" data-i18n="home.svc.1.desc">Konsepsiya, planlaşdırma, 3D vizuallaşdırma və işçi sənədlər</p>
+              <span class="service__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="service" data-service>
+            <a href="#elaqe" class="service__row">
+              <span class="service__num">02.</span>
+              <h3 class="service__name" data-i18n="home.svc.2.name">Açar təhvil təmir</h3>
+              <p class="service__desc" data-i18n="home.svc.2.desc">Qabaqcıl materiallarla tam təmir və təchizat — vaxtında, zəmanətlə</p>
+              <span class="service__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="service" data-service>
+            <a href="#elaqe" class="service__row">
+              <span class="service__num">03.</span>
+              <h3 class="service__name" data-i18n="home.svc.3.name">Müəllif nəzarəti</h3>
+              <p class="service__desc" data-i18n="home.svc.3.desc">Layihənin hər detalının dizayna tam uyğun icrasına nəzarət</p>
+              <span class="service__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="service" data-service>
+            <a href="#elaqe" class="service__row">
+              <span class="service__num">04.</span>
+              <h3 class="service__name" data-i18n="home.svc.4.name">Mebel və dekor seçimi</h3>
+              <p class="service__desc" data-i18n="home.svc.4.desc">Fərdi sifarişlə mebel, işıqlandırma və aksesuarların komplektləşdirilməsi</p>
+              <span class="service__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+ 
+    <!-- QUOTE PARALLAX BAND -->
+    <!-- <section class="quoteband" aria-label="Deviz" data-i18n-aria="home.quote.aria">
+      <div class="quoteband__bg" data-band-parallax>
+        <img src="assets/img/wide-hall.jpg" alt="" aria-hidden="true" />
+        <div class="quoteband__veil"></div>
+      </div>
+      <blockquote class="quoteband__quote" data-quote-animate>
+        <p class="quoteband__line" data-quote-line data-i18n-html="home.slogan">«Hekayəni <em>birlikdə</em> yazaq.»</p>
+      </blockquote>
+    </section> -->
+
+    <!-- 05 SENETKARLIG -->
+    <section class="craft section" id="senetkarliq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">05</span>
+          <span class="section-head__label" data-i18n="home.craft.label">Sənətkarlıq</span>
+          <span class="section-head__rule"></span>
+        </div>
+
+        <div class="craft__grid">
+          <div class="craft__text">
+            <h2 class="section-title" data-split-lines data-i18n-html="home.craft.title">Əl işi, <em>millimetr</em></h2>
+            <p data-fade data-i18n="home.craft.p1">Dekorativ panellərdən gizli işıqlandırma həllərinə, təbii mərmərdən ağac detallarına qədər hər seçim estetik bütövlük və yüksək keyfiyyət prinsipi ilə həyata keçirilir. Peşəkar komandamız hər mərhələdə layihənin dizayn konsepsiyasına, texniki dəqiqliyinə və ən incə detallarına xüsusi diqqət yetirir.</p>
+            <p data-fade data-i18n="home.craft.p2">Nəticə: katalogdan yox, xarakterdən danışan interyer.</p>
+          </div>
+          <figure class="craft__media craft__media--tall" data-reveal>
+            <video class="craft__video" autoplay muted loop playsinline preload="metadata" poster="assets/img/detail-led.jpg" aria-label="Divar nişində LED lenta montajı" data-i18n-aria="home.craft.videoAria">
+              <source src="assets/video/craft-led.mp4" type="video/mp4" />
+            </video>
+          </figure>
+          <figure class="craft__media" data-reveal>
+            <img src="assets/img/detail-marble.jpg" alt="Bürünc inlay ilə mərmər lövhənin quraşdırılması" data-i18n-alt="home.craft.imgAlt" data-parallax-img loading="lazy" />
+          </figure>
+        </div>
+      </div>
+
+      <div class="studio">
+        <div class="studio__media" data-reveal>
+          <video class="studio__video" autoplay muted loop playsinline preload="none" poster="assets/img/studio.jpg" aria-hidden="true">
+            <source src="assets/video/studio.mp4" type="video/mp4" />
+          </video>
+          <div class="studio__veil"></div>
+          <div class="studio__caption">
+            <span class="section-head__label" data-i18n="home.studio.label">Dizayn studiyamızdan</span>
+            <p data-i18n="home.studio.text">Material, işıq və proporsiya — layihə masada başlayır.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- 07 ELAQE -->
+    <section class="contact section" id="elaqe">
+      <div class="container contact__inner">
+        <p class="contact__overline" data-contact-fade>
+          <span class="line"></span><span data-i18n="home.contact.overline">Yeni layihənizə hazırıq</span><span class="line"></span>
+        </p>
+        <h2 class="contact__title" aria-label="Hekayəni birlikdə yazaq" data-i18n-aria="home.slogan.aria" data-contact-title>
+          <span class="contact__title-row">
+            <span class="contact__word" data-contact-word data-i18n="home.contact.w1">HEKAYƏNİ</span>
+            <em class="contact__word contact__word--italic" data-contact-word data-i18n="home.contact.w2">birlikdə</em>
+          </span>
+          <span class="contact__title-row">
+            <span class="contact__word" data-contact-word data-i18n="home.contact.w3">YAZAQ</span>
+          </span>
+        </h2>
+        <div class="contact__actions" data-contact-fade>
+          <a href="https://www.instagram.com/incigroupdesign?stkn=ZThvOWlsdmRpdGVs" target="_blank" rel="noopener" class="btn btn--gold btn--big" data-magnetic><span data-i18n="home.contact.btn">Konsultasiya üçün yazın</span></a>
+        </div>
+        <div class="contact__links" data-contact-fade>
+          <a href="https://www.instagram.com/incigroupdesign?stkn=ZThvOWlsdmRpdGVs" target="_blank" rel="noopener" data-magnetic>Instagram — @incigroupdesign</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/logo-full.png" alt="İNCİ GROUP" class="footer__logo" />
+        <!-- <p>Milli və təbii rənglərin müasir təfsiri — barokko təriki ilə.</p> -->
+      </div>
+      <nav class="footer__nav" aria-label="Alt naviqasiya" data-i18n-aria="home.f.navAria">
+        <a href="#haqqimizda" data-i18n="home.f.about">Haqqımızda</a>
+        <a href="#uslublar" data-i18n="home.f.styles">Üslublar</a>
+        <a href="instagram.html">Instagram</a>
+        <a href="#xidmetler" data-i18n="home.f.services">Xidmətlər</a>
+        <a href="#layiheler" data-i18n="home.f.projects">Layihələr</a>
+        <a href="#proses" data-i18n="home.f.process">Proses</a>
+        <a href="#elaqe" data-i18n="home.f.contact">Əlaqə</a>
+      </nav>
+      <div class="footer__meta">
+        <span>© 2026 İNCİ GROUP DESİGN</span>
+        <span data-i18n="home.f.city">Bakı, Azərbaycan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp — üzən əlaqə düyməsi -->
+  <a class="wa-fab" href="https://wa.me/994502540781?text=Salam!%20Layih%C9%99m%20il%C9%99%20ba%C4%9Fl%C4%B1%20konsultasiya%20almaq%20ist%C9%99yir%C9%99m."
+     target="_blank" rel="noopener" aria-label="WhatsApp ilə əlaqə saxlayın" data-i18n-aria="home.wa.aria">
+    <span class="wa-fab__tip" data-i18n="home.wa.tip">WhatsApp ilə yazın</span>
+    <span class="wa-fab__core" aria-hidden="true">
+      <span class="wa-fab__pulse"></span>
+      <span class="wa-fab__pulse wa-fab__pulse--2"></span>
+      <span class="wa-fab__btn">
+        <svg viewBox="0 0 32 32" width="30" height="30" focusable="false" aria-hidden="true">
+          <path fill="#fff" d="M16.004 3C8.832 3 3 8.832 3 16.004c0 2.41.656 4.66 1.8 6.594L3 29l6.59-1.728A12.92 12.92 0 0 0 16.004 29C23.168 29 29 23.168 29 16.004 29 8.832 23.168 3 16.004 3zm7.52 18.367c-.313.88-1.823 1.615-2.55 1.72-.687.097-1.55.138-2.502-.157-.58-.18-1.323-.428-2.28-.838-4.012-1.736-6.62-5.79-6.82-6.06-.195-.27-1.615-2.147-1.615-4.095s1.023-2.906 1.386-3.305c.363-.4.79-.5 1.053-.5.263 0 .527.002.758.014.243.012.568-.092.89.68.33.79 1.12 2.736 1.22 2.934.1.197.166.43.03.69-.13.26-.197.423-.39.65-.197.227-.413.507-.59.68-.197.197-.4.41-.172.805.227.395 1.01 1.665 2.168 2.697 1.49 1.33 2.747 1.743 3.142 1.94.395.197.625.165.855-.1.23-.263.99-1.155 1.253-1.552.263-.395.527-.33.89-.197.363.13 2.305 1.087 2.7 1.285.395.197.658.295.755.46.098.164.098.95-.215 1.83z"/>
+        </svg>
+      </span>
+    </span>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+ 
+    <script src="./js/i18n.js"></script>
+  <!-- <script src="./js/main.js"></script> -->
+   <script src="js/main.js?v=7"></script>
+</body>
+</html>
