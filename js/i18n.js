@@ -21,7 +21,7 @@ const translations = {
     "about.title": "Haqqımızda | İnci Group MMC",
     "about.h1": "Haqqımızda",
     "about.label": "TARİXÇƏ",
-        "about.p1": "<strong>“İnci Group MMC”</strong> — 13 ildən artıq peşəkar təcrübəyə malik, təmir-tikinti, interyer və eksteryer dizayn sahələrində fəaliyyət göstərən şirkətdir. Fəaliyyətimiz boyunca müasir memarlıq və dizayn yanaşmalarını yüksək keyfiyyətli icra ilə birləşdirərək fərqli və funksional məkanlar yaratmışıq.",
+    "about.p1": "<strong>“İnci Group MMC”</strong> — 13 ildən artıq peşəkar təcrübəyə malik, təmir-tikinti, interyer və eksteryer dizayn sahələrində fəaliyyət göstərən şirkətdir. Fəaliyyətimiz boyunca müasir memarlıq və dizayn yanaşmalarını yüksək keyfiyyətli icra ilə birləşdirərək fərqli və funksional məkanlar yaratmışıq.",
     "about.p2": "Əsas məqsədimiz müştərilərimizin arzu və gözləntilərini nəzərə alaraq estetik, komfortlu və funksional məkanlar formalaşdırmaq, hər layihədə mükəmməllik və keyfiyyət standartlarını qorumaqdır. Dizayn və layihələndirmədən başlayaraq təmir-tikinti işlərinədək kompleks həllər təqdim edirik.",
     "about.p3": "İnci Group MMC olaraq hər bir layihəyə fərdi yanaşır, müasir texnologiyalardan, keyfiyyətli materiallardan və peşəkar komandamızın təcrübəsindən istifadə edirik. Fəaliyyətimiz ərzində qazandığımız bilik və təcrübəni hər yeni layihəyə daşıyaraq müştərilərimizlə etibarlı və uzunmüddətli əməkdaşlıq qurmağa davam edirik.",
 
@@ -155,55 +155,58 @@ const translations = {
     "fs.q.notes.ph": "Layihə barədə istəkləriniz...",
     "fs.q.submit": "Pulsuz Smeta Tələb Et",
     "fs.q.success": "Müraciətiniz qəbul olundu! Tezliklə sizinlə əlaqə saxlayacağıq.",
+
     /* XİDMƏTLƏR SƏHİFƏSİ */
-"services.hero.title": "Xidmətlərimiz",
-"services.hero.subtitle": "İnci Group olaraq xəyalınızdakı məkanları peşəkar memarlıq, tikinti və fasad həlləri ilə gerçəkləşdiririk.",
+    "services.hero.title": "Xidmətlərimiz",
+    "services.hero.subtitle": "İnci Group olaraq xəyalınızdakı məkanları peşəkar memarlıq, tikinti və fasad həlləri ilə gerçəkləşdiririk.",
 
-"services.filter.all": "Hamısı",
-"services.filter.interior": "İnteryer Dizayn",
-"services.filter.exterior": "Eksteryer Dizayn",
-"services.filter.facade": "Fasad Həlləri",
+    "services.filter.all": "Hamısı",
+    "services.filter.interior": "İnteryer Dizayn",
+    "services.filter.exterior": "Eksteryer Dizayn",
+    "services.filter.facade": "Fasad Həlləri",
 
-"services.interior.title": "İnteryer Dizayn & Təmir",
-"services.interior.item1": "Fərdi konseptual dizayn və 3D vizuallaşdırma",
-"services.interior.item2": "Lüks mebel, işıqlandırma və dekorasiya seçimi",
-"services.interior.item3": "A-dan Z-yə zəmanətli təmir və tamamlama işləri",
+    "services.interior.title": "İnteryer Dizayn & Təmir",
+    "services.interior.item1": "Fərdi konseptual dizayn və 3D vizuallaşdırma",
+    "services.interior.item2": "Lüks mebel, işıqlandırma və dekorasiya seçimi",
+    "services.interior.item3": "A-dan Z-yə zəmanətli təmir və tamamlama işləri",
 
-"services.exterior.title": "Eksteryer dizayn",
-"services.exterior.item1": "Fərdi villa, rezidens və obyektlərin eksteryer layihələndirilməsi",
-"services.exterior.item2": "3D fotorealistik vizuallaşdırma və fasad işlənməsi",
-"services.exterior.item3": "Üsluba uyğun dəqiq material seçimi və fasad smetası",
+    "services.exterior.title": "Eksteryer dizayn",
+    "services.exterior.item1": "Fərdi villa, rezidens və obyektlərin eksteryer layihələndirilməsi",
+    "services.exterior.item2": "3D fotorealistik vizuallaşdırma və fasad işlənməsi",
+    "services.exterior.item3": "Üsluba uyğun dəqiq material seçimi və fasad smetası",
 
-"services.facade.title": "Fasad Həlləri",
-"services.facade.item1": "Aqlay, kabançik, kompozit və modern şüşə fasadlar",
-"services.facade.item2": "Fasad izolyasiyası və estetik gecə işıqlandırması",
-"services.facade.item3": "Hava şəraitinə dözümlü premium material seçimi",
+    "services.facade.title": "Fasad Həlləri",
+    "services.facade.item1": "Aqlay, kabançik, kompozit və modern şüşə fasadlar",
+    "services.facade.item2": "Fasad izolyasiyası və estetik gecə işıqlandırması",
+    "services.facade.item3": "Hava şəraitinə dözümlü premium material seçimi",
 
-"services.learn": "Ətraflı Öyrən",
+    "services.learn": "Ətraflı Öyrən",
 
-"services.why.title": "Niyə İnci Group?",
-"services.why.item1.bold": "Peşəkar Heyət:",
-"services.why.item1.text": "Təcrübəli memar və mühəndis komandası",
-"services.why.item2.bold": "Dəqiq Vaxt:",
-"services.why.item2.text": "Layihələrin müqavilə vaxtında təhvili",
-"services.why.item3.bold": "Keyfiyyət Zəmanəti:",
-"services.why.item3.text": "Yüksək standartlı materiallar",
-"services.why.item4.bold": "Şəffaf Smeta:",
-"services.why.item4.text": "Gizli xərclər olmadan dəqiq büdcə planlaması",
-"services.contact": "Bizimlə Əlaqə",
+    "services.why.title": "Niyə İnci Group?",
+    "services.why.item1.bold": "Peşəkar Heyət:",
+    "services.why.item1.text": "Təcrübəli memar və mühəndis komandası",
+    "services.why.item2.bold": "Dəqiq Vaxt:",
+    "services.why.item2.text": "Layihələrin müqavilə vaxtında təhvili",
+    "services.why.item3.bold": "Keyfiyyət Zəmanəti:",
+    "services.why.item3.text": "Yüksək standartlı materiallar",
+    "services.why.item4.bold": "Şəffaf Smeta:",
+    "services.why.item4.text": "Gizli xərclər olmadan dəqiq büdcə planlaması",
+    "services.contact": "Bizimlə Əlaqə",
 
-"services.faq.title": "Tez-tez Verilən Suallar",
-"services.faq.q1": "1. Dizayn layihəsinin hazırlanması nə qədər vaxt aparır?",
-"services.faq.a1": "Məkanın sahəsindən və istənilən üslubdan asılı olaraq dizayn layihəsi ortalama 15-30 gün ərzində tam hazır olur.",
-"services.faq.q2": "2. Təmir işlərinə zəmanət verirsinizmi?",
-"services.faq.a2": "Bəli, həyata keçirdiyimiz bütün təmir işlərinə rəsmi müqavilə əsasında zəmanət veririk.",
-"services.faq.q3": "3. Qiymətlər necə hesablanır?",
-"services.faq.a3": "Qiymətlər sahənin kvadratmetrinə, seçilən materialların növünə və işin mürəkkəbliyinə əsasən fərdi smeta şəklində hesablanır.",
+    "services.faq.title": "Tez-tez Verilən Suallar",
+    "services.faq.q1": "1. Dizayn layihəsinin hazırlanması nə qədər vaxt aparır?",
+    "services.faq.a1": "Məkanın sahəsindən və istənilən üslubdan asılı olaraq dizayn layihəsi ortalama 15-30 gün ərzində tam hazır olur.",
+    "services.faq.q2": "2. Təmir işlərinə zəmanət verirsinizmi?",
+    "services.faq.a2": "Bəli, həyata keçirdiyimiz bütün təmir işlərinə rəsmi müqavilə əsasında zəmanət veririk.",
+    "services.faq.q3": "3. Qiymətlər necə hesablanır?",
+    "services.faq.a3": "Qiymətlər sahənin kvadratmetrinə, seçilən materialların növünə və işin mürəkkəbliyinə əsasən fərdi smeta şəklində hesablanır.",
 
-"services.cta.title": "Layihənizi Birlikdə Yaradaq",
-"services.cta.text": "İnteryer, tikinti və ya fasad işləriniz üçün pulsuz konsultasiya və smeta təklifi alın.",
-"services.cta.button": "Məsləhət Alın",
- "minimalist.title": "Minimalist Dizayn | İnci Group",
+    "services.cta.title": "Layihənizi Birlikdə Yaradaq",
+    "services.cta.text": "İnteryer, tikinti və ya fasad işləriniz üçün pulsuz konsultasiya və smeta təklifi alın.",
+    "services.cta.button": "Məsləhət Alın",
+
+    /* MINIMALIST */
+    "minimalist.title": "Minimalist Dizayn | İnci Group",
 
     "minimalist.hero.alt": "Modern interyer dizaynı",
     "minimalist.hero.subtitle": "KOLLEKSİYA",
@@ -254,19 +257,18 @@ const translations = {
     "minimalist.youth.alt2": "Gənc otağı modeli 2",
     "minimalist.youth.title": "Gənc otağı dizaynı",
     "minimalist.youth.text": "Dərs və istirahət zonalarının erqonomik bölgüsü, modern mebel həlləri və dinamik üslub. Şəxsi zövqə uyğun funksional saxlama sistemləri və işıqlı mühitlə rahat, müasir məkan yaradırıq.",
-      // HERO
+
+    /* MODERN */
     "modern.title": "Modern modellər | İnci Group",
     "modern.heroAlt": "Modern interyer dizaynı",
     "modern.collection": "KOLLEKSİYA",
     "modern.heading": "Modern Modellər",
     "modern.contact": "Konsultasiya üçün yazın",
 
-    // COMMON
     "modern.discover": "KƏŞF ET",
     "modern.prev": "Əvvəlki şəkil",
     "modern.next": "Növbəti şəkil",
 
-    // LIVING ROOM
     "modern.livingTitle": "Qonaq otağı dizaynı",
     "modern.livingText": "Geniş məkan hissiyyatı, modern mebel formaları və xüsusi işıqlandırma ssenariləri. Zövqlü rəng palitrası, aksent divar həlləri və keyfiyyətli tekstil seçimləri ilə qonaq otağınızda zərif və müasir atmosfer yaradırıq.",
 
@@ -275,7 +277,6 @@ const translations = {
     "modern.livingAlt3": "Qonaq otağı modeli 3",
     "modern.livingAlt4": "Qonaq otağı modeli 4",
 
-    // BEDROOM
     "modern.bedroomTitle": "Yataq otağı dizaynı",
     "modern.bedroomText": "Müasir mebel formaları, gizli LED işıqlandırma və zövqlü rəng palitrası. Yumşaq başlıqlı çarpayı, funksional qarderob və aksent divar həlləri ilə yataq otağınızda maksimum rahatlıq və müasir stil yaradırıq.",
 
@@ -283,7 +284,6 @@ const translations = {
     "modern.bedroomAlt2": "Yataq otağı modeli 2",
     "modern.bedroomAlt3": "Yataq otağı modeli 3",
 
-    // KITCHEN
     "modern.kitchenTitle": "Mətbəx dizaynı",
     "modern.kitchenText": "Minimalist tutacaqsız qapaqlar, inteqrasiya olunmuş məişət texnikası və lakonik xətlər. Funksional saxlama sistemləri, keyfiyyətli dəzgahüstü materiallar və zövqlü işıqlandırma ilə mətbəxinizdə müasir və rahat mühit yaradırıq.",
 
@@ -292,7 +292,6 @@ const translations = {
     "modern.kitchenAlt3": "Mətbəx modeli 3",
     "modern.kitchenAlt4": "Mətbəx modeli 4",
 
-    // BATHROOM
     "modern.bathroomTitle": "Sanuzel dizaynı",
     "modern.bathroomText": "Ankastr santexnika sistemləri, gizli LED işıqlandırma və iri formatlı kafel həlləri. Nəfis rəng tonları, şüşə duş kabinası və funksional asma mebellərlə sanuzelinizdə müasir və komfortlu mühit yaradırıq.",
 
@@ -301,7 +300,6 @@ const translations = {
     "modern.bathroomAlt3": "Sanuzel modeli 3",
     "modern.bathroomAlt4": "Sanuzel modeli 4",
 
-    // HALL
     "modern.hallTitle": "Dəhliz dizaynı",
     "modern.hallText": "Giriş zonasının erqonomik planlaması, funksional geyim və ayaqqabı şkafları. Böyük güzgü panelləri, aksent işıqlandırma və davamlı material seçimi ilə dəhlizinizdə geniş və səliqəli mühit yaradırıq.",
 
@@ -309,14 +307,12 @@ const translations = {
     "modern.hallAlt2": "Dəhliz modeli 2",
     "modern.hallAlt3": "Dəhliz modeli 3",
 
-    // YOUTH ROOM
     "modern.youthTitle": "Gənc otağı dizaynı",
     "modern.youthText": "Dinamik xətlər, erqonomik iş masası və rahat istirahət zonası. Ağıllı saxlama sistemləri, xüsusi LED işıqlandırma ssenariləri və müasir rəng palitrası ilə gənclərin fərdiliyini əks etdirən funksional məkan yaradırıq.",
 
     "modern.youthAlt1": "Gənc otağı modeli 1",
     "modern.youthAlt2": "Gənc otağı modeli 2",
 
-    // FOOTER
     "modern.footerNav": "Alt naviqasiya",
     "modern.footerAbout": "Haqqımızda",
     "modern.footerStyles": "Üslublar",
@@ -326,18 +322,18 @@ const translations = {
     "modern.footerContact": "Əlaqə",
     "modern.copyright": "İnci Group MMC. Bütün hüquqlar qorunur.",
     "modern.location": "Bakı, Azərbaycan",
-     "neoclassic.title": "Neoklassik Dizaynlar | İnci Group",
+
+    /* NEOKLASSIK */
+    "neoclassic.title": "Neoklassik Dizaynlar | İnci Group",
     "neoclassic.heroAlt": "Neoklassik interyer dizaynı",
     "neoclassic.collection": "KOLLEKSİYA",
     "neoclassic.heading": "Neoklassik Dizaynlar",
     "neoclassic.contact": "Konsultasiya üçün yazın",
 
-    // COMMON
     "neoclassic.discover": "KƏŞF ET",
     "neoclassic.prev": "Əvvəlki şəkil",
     "neoclassic.next": "Növbəti şəkil",
 
-    // LIVING ROOM
     "neoclassic.livingTitle": "Neoklassik Qonaq otağı dizaynı",
     "neoclassic.livingText": "Zərif çıraqlar, simmetrik xətlər və nəfis dekorativ moldinq həlləri. Müasir komfortla klassik understated lüksün mükəmməl vəhdəti, zəngin teksturalar və zamansız estetik atmosfer yaradırıq.",
 
@@ -345,7 +341,6 @@ const translations = {
     "neoclassic.livingAlt2": "Neoklassik qonaq otağı modeli 2",
     "neoclassic.livingAlt3": "Neoklassik qonaq otağı modeli 3",
 
-    // BEDROOM
     "neoclassic.bedroomTitle": "Neoklassik Yataq otağı dizaynı",
     "neoclassic.bedroomText": "Zərif moldinqlər, yumşaq parça başlıqlı yataq və simmetrik işıqlandırma həlləri. Pastel tonların və nəfis teksturaların harmoniyası ilə yataq otağınızda sakit, lüks və rahat mühit yaradırıq.",
 
@@ -353,7 +348,6 @@ const translations = {
     "neoclassic.bedroomAlt2": "Neoklassik yataq otağı modeli 2",
     "neoclassic.bedroomAlt3": "Neoklassik yataq otağı modeli 3",
 
-    // KITCHEN
     "neoclassic.kitchenTitle": "Neoklassik Mətbəx dizaynı",
     "neoclassic.kitchenText": "Çərçivəli (frezerli) mebel qapaqları, mərkəzi ada və zərif mərmər fakturaları. Müasir ergonomika ilə klassik detalların ahəngi, keyfiyyətli furnitura və estetik işıqlandırma ilə mətbəxinizdə lüks mühit yaradırıq.",
 
@@ -361,7 +355,6 @@ const translations = {
     "neoclassic.kitchenAlt2": "Neoklassik mətbəx modeli 2",
     "neoclassic.kitchenAlt3": "Neoklassik mətbəx modeli 3",
 
-    // BATHROOM
     "neoclassic.bathroomTitle": "Neoklassik Sanuzel dizaynı",
     "neoclassic.bathroomText": "İş mühitini həm nüfuzlu, həm də rahat edən kabinet dizaynları. Masa, kitab rəfləri və saxlama sistemləri erqonomik şəkildə yerləşdirilir.",
 
@@ -369,13 +362,11 @@ const translations = {
     "neoclassic.bathroomAlt2": "Neoklassik sanuzel modeli 2",
     "neoclassic.bathroomAlt3": "Neoklassik sanuzel modeli 3",
 
-    // CORRIDOR
     "neoclassic.corridorTitle": "Neoklassik dəhliz dizaynı",
     "neoclassic.corridorText": "Divar moldinqləri, böyük çərçivəli güzgülər və simmetrik çilçıraq işıqlandırması. Nəfis geyim şkafları, mərmər fakturalı döşəmə və zərif konsol həlləri ilə evin girişində lüks və zövqlü qarşılanma zonası yaradırıq.",
 
     "neoclassic.corridorAlt1": "Neoklassik dəhliz modeli 1",
 
-    // YOUTH ROOM
     "neoclassic.youthTitle": "Neoklassik gənc otağı dizaynı",
     "neoclassic.youthText": "Zərif dekorativ moldinqlər, klassik xətlərə malik funksional mebellər və pastel rəng tonları. Erqonomik iş masası, rahat istirahət zonası və estetik işıqlandırma həlləri ilə gənclər üçün həm nəfis, həm də rahat mühit yaradırıq.",
 
@@ -383,7 +374,6 @@ const translations = {
     "neoclassic.youthAlt2": "Neoklassik gənc otağı modeli 2",
     "neoclassic.youthAlt3": "Neoklassik gənc otağı modeli 3",
 
-    // FOOTER
     "neoclassic.footerNav": "Alt naviqasiya",
     "neoclassic.footerAbout": "Haqqımızda",
     "neoclassic.footerStyles": "Üslublar",
@@ -393,7 +383,9 @@ const translations = {
     "neoclassic.footerContact": "Əlaqə",
     "neoclassic.copyright": "İnci Group MMC. Bütün hüquqlar qorunur.",
     "neoclassic.location": "Bakı, Azərbaycan",
-     "classic.pageTitle": "Modern modellər | İnci Group",
+
+    /* KLASSIK */
+    "classic.pageTitle": "Modern modellər | İnci Group",
     "classic.heroAlt": "Klassik interyer dizaynı",
     "classic.collection": "KOLLEKSİYA",
     "classic.heading": "Klassik Dizaynlar",
@@ -459,7 +451,9 @@ const translations = {
     "classic.footerContact": "Əlaqə",
     "classic.copyright": "İnci Group MMC. Bütün hüquqlar qorunur.",
     "classic.location": "Bakı, Azərbaycan",
-     "contact.pageTitle": "Əlaqə | İnci Group",
+
+    /* ƏLAQƏ SƏHİFƏSİ */
+    "contact.pageTitle": "Əlaqə | İnci Group",
     "contact.overline": "Yeni layihənizə hazırıq",
     "contact.titleFirst": "HEKAYƏNİ",
     "contact.titleItalic": "birlikdə",
@@ -485,135 +479,136 @@ const translations = {
     "contact.footerContact": "Əlaqə",
     "contact.copyright": "İnci Group MMC. Bütün hüquqlar qorunur.",
     "contact.location": "Bakı, Azərbaycan",
-    "home.title": "İnciGroupDesign — İnteryer Dizayn & Təmir",
-"home.skip": "Məzmuna keç",
- 
-"home.hero.l0": "Evinizin hər güşəsi xarakterinizi danışsın!",
-"home.hero.l1": "Bəs siz hansı hekayəni seçirsiniz?",
-"home.hero.l2": "Zərif neoklassika, azad modern<br><em>yoxsa</em><br>ehtişamlı klassika?",
-"home.slogan": "«Hekayəni <em>birlikdə</em> yazaq.»",
-"home.slogan.hero": "«<span class=\"hero__slogan-yellow\">Hekayəni</span> <em>birlikdə</em> yazaq.»",
-"home.slogan.aria": "Hekayəni birlikdə yazaq",
-"home.hero.sub": "Estetika və rahatlığın müasir <em>interyerdə</em> vəhdəti !",
-"home.hero.btn1": "Layihələrə bax",
-"home.hero.btn2": "Konsultasiya",
-"home.hero.scroll": "Aşağı sürüşdür",
- 
-"home.marquee1": "İnteryer Dizayn <i>✦</i> Təmir &amp; Təchizat <i>✦</i> Fasad həlləri <i>✦</i> Müəllif Nəzarəti <i>✦</i> 3D Vizuallaşdırma <i>✦</i>&nbsp;",
-"home.marquee2": "İnteryer Dizayn <i>✦</i> Təmir &amp; Təchizat <i>✦</i> Eksteryer Dizayn <i>✦</i> Müəllif Nəzarəti <i>✦</i> 3D Vizuallaşdırma <i>✦</i>&nbsp;",
- 
-"home.about.label": "Haqqımızda",
-"home.about.statement": "Hər məkana özünəməxsus yanaşaraq estetik və zamansız interyerlər yaradırıq",
-"home.about.caption": "Müasir yemək zonası — yaşayış kompleksi layihəsi",
-"home.about.videoAria": "Müasir yemək zonası — İNCİ BAROCCO layihəsi",
-"home.about.p1": "İNCİ GROUP təmir və dizayn şirkətidir. Bizim üçün interyer sadəcə divar, döşəmə və tavan deyil — zövqünuzu xarakterizə edən məkandır",
-"home.about.p2": "Konsepsiyadan açar təhvilə qədər bütün prosesi öz üzərimizə götürürük: layihələndirmə, 3D vizuallaşdırma, təmir, təchizat və müəllif nəzarəti və s.",
-// "home.about.stat1": "Tamamlanmış layihə",
-"home.about.stat1": "Çoxsaylı tamamlanmış layihələr",
-"home.about.stat2": "İllik təcrübə",
-"home.about.stat3": "Nəfərlik komanda",
- 
-"home.styles.label": "Dizayn üslubları",
-"home.styles.title": "Evinizin hər guşəsi <em>sizin xarakterinizi</em> danışsın",
-"home.styles.lead": "Bəs siz hansı hekayəni seçirsiniz? — Zərif Neoklassika Azad Modern yoxsa  Ehtişamlı Klassika?",
-"home.styles.cta": "Gəlin hekayəni birlikdə yazaq.",
-"home.styles.motto": "«Hekayəni birlikdə yazaq»",
-"home.styles.mottoAria": "Ana şüar",
-"home.styles.tabsAria": "Dizayn üslubları",
- 
-"home.st.neo.badge": "01 · Neoklassika",
-"home.st.neo.title": "Neoklassika",
-"home.st.neo.slogan": "«Zəriflik və lüksü gündəlik həyatınıza daşıyın»",
-"home.st.neo.info": "Zamansız zəriflik və müasir rahatlıq bir arada.",
-"home.st.neo.alt": "Eyni qonaq otağı — Neoklassika üslubu",
- 
-"home.st.mod.badge": "02 · Modern",
-"home.st.mod.title": "Müasir üslub",
-"home.st.mod.slogan": "«Gələcəyin evini bu gündən yaşayın»",
-"home.st.mod.info": "Sadə, funksional və iddialı — artıq detallarla vaxt itirmədən məkanını maksimum səmərəli və stil sahibi etmək istəyənlər üçün.",
-"home.st.mod.alt": "Eyni qonaq otağı — Modern üslub",
- 
-"home.st.min.badge": "03 · Minimalizm",
-"home.st.min.title": "Minimalizm",
-"home.st.min.slogan": "«Sadəliyi dəbdəbəyə çevirərək müasir tərzi yaşayın»",
-"home.st.min.info": "Az əşya, maksimum hüzur. Evinizdəki vizual səs-küyü unudun və nəfəs alan məkanlar yaradın.",
-"home.st.min.alt": "Eyni qonaq otağı — Minimalizm",
- 
-"home.st.skan.badge": "04 · Skandinav",
-"home.st.skan.title": "Skandinav",
-"home.st.skan.slogan": "«Məkanınızda səmimiyyəti kəşf edin»",
-"home.st.skan.info": "Evinizə işıq, istilik və təbiətin toxunuşunu gətirin. Günün yorğunluğunu təbii taxta tonları və yumşaq teksturalarla unudun.",
-"home.st.skan.alt": "Eyni qonaq otağı — Skandinav üslubu",
- 
-"home.st.klas.badge": "05 · Klassika",
-"home.st.klas.title": "Klassika",
-"home.st.klas.slogan": "«Mənzilinizə saray dəbdəbəsi qazandırın»",
-"home.st.klas.info": "Evi sadəcə yaşayış yeri deyil, incəsənət əsəri kimi görənlər üçün. Qızılı naxışlar, dərin elementlər, əzəmətli detallar ilə zamanın fövqündə olan bir stil.",
-"home.st.klas.alt": "Eyni qonaq otağı — Klassik üslub",
- 
-"home.st.jap.badge": "06 · Japandi",
-"home.st.jap.title": "Japandi",
-"home.st.jap.slogan": "«Günün yorğunluğunu qapının arxasında qoyub, hüzur dolu məkanınıza daxil olun»",
-"home.st.jap.info": "Artıq detallardan uzaq, təbii taxta toxunuşları, alçaq və rahat mebellər ilə evinizə harmoniya qatır, məkanı geniş göstərir. Təbii materiallarla evin havasını dəyişir — zehin yormayan minimalist estetika.",
-"home.st.jap.alt": "Eyni qonaq otağı — Japandi üslubu",
- 
-"home.st.other.badge": "07 · Digər üslublar",
-"home.st.other.title": "Digər üslublar",
-"home.st.other.slogan": "«Sizin hekayəniz bir üsluba sığmırsa — yenisini birlikdə yaradaq»",
-"home.st.other.info": "Loft, Art Deco, Mediterranean və daha çoxu. Mövcud kataloqdan kənar, sizin xarakterinizə uyğun fərdi qarışıq da mümkündür.",
-"home.st.other.btn": "Öz üslubumu danışım",
- 
-"home.tab.neo": "1. Neoklassika",
-"home.tab.mod": "2. Modern",
-"home.tab.min": "3. Minimalizm",
-"home.tab.skan": "4. Skandinav",
-"home.tab.klas": "5. Klassika",
-"home.tab.jap": "6. Japandi",
-"home.tab.other": "7. Digər üslublar",
- 
-"home.svc.label": "Xidmətlər",
-"home.svc.title": "Başdan-sona <em>tək məsuliyyət</em>",
-"home.svc.1.name": "İnteryer dizayn layihələndirməsi",
-"home.svc.1.desc": "Konsepsiya, planlaşdırma, 3D vizuallaşdırma və işçi sənədlər",
-"home.svc.2.name": "Açar təhvil təmir",
-"home.svc.2.desc": "Qabaqcıl materiallarla tam təmir və təchizat — vaxtında, zəmanətlə",
-"home.svc.3.name": "Müəllif nəzarəti",
-"home.svc.3.desc": "Layihənin hər detalının dizayna tam uyğun icrasına nəzarət",
-"home.svc.4.name": "Mebel və dekor seçimi",
-"home.svc.4.desc": "Fərdi sifarişlə mebel, işıqlandırma və aksesuarların komplektləşdirilməsi",
- 
-"home.quote.aria": "Deviz",
- 
-"home.craft.label": "Sənətkarlıq",
-"home.craft.title": "Əl işi, <em>millimetr</em>",
-"home.craft.p1": "Dekorativ panellərdən gizli işıqlandırma həllərinə, təbii mərmərdən ağac detallarına qədər hər seçim estetik bütövlük və yüksək keyfiyyət prinsipi ilə həyata keçirilir. Peşəkar komandamız hər mərhələdə layihənin dizayn konsepsiyasına, texniki dəqiqliyinə və ən incə detallarına xüsusi diqqət yetirir.",
-"home.craft.p2": "Nəticə: katalogdan yox, xarakterdən danışan interyer.",
-"home.craft.videoAria": "Divar nişində LED lenta montajı",
-"home.craft.imgAlt": "Bürünc inlay ilə mərmər lövhənin quraşdırılması",
-"home.studio.label": "Dizayn studiyamızdan",
-"home.studio.text": "Material, işıq və proporsiya — layihə masada başlayır.",
- 
-"home.contact.overline": "Yeni layihənizə hazırıq",
-"home.contact.w1": "HEKAYƏNİ",
-"home.contact.w2": "birlikdə",
-"home.contact.w3": "YAZAQ",
-"home.contact.btn": "Konsultasiya üçün yazın",
- 
-"home.f.navAria": "Alt naviqasiya",
-"home.f.about": "Haqqımızda",
-"home.f.styles": "Üslublar",
-"home.f.services": "Xidmətlər",
-"home.f.projects": "Layihələr",
-"home.f.process": "Proses",
-"home.f.contact": "Əlaqə",
-"home.f.city": "Bakı, Azərbaycan",
- 
-"home.wa.aria": "WhatsApp ilə əlaqə saxlayın",
-"home.wa.tip": "WhatsApp ilə yazın",
 
+    /* ANA SƏHİFƏ */
+    "home.title": "İnciGroupDesign — İnteryer Dizayn & Təmir",
+    "home.skip": "Məzmuna keç",
+
+    "home.hero.l0": "Evinizin hər guşəsi xarakterinizi danışsın!",
+    "home.hero.l1": "Bəs siz hansı hekayəni seçirsiniz?",
+    "home.hero.l2": "Zərif neoklassika, azad modern<br><em>yoxsa</em><br>ehtişamlı klassika?",
+    "home.slogan": "«Hekayəni <em>birlikdə</em> yazaq.»",
+    "home.slogan.hero": "«<span class=\"hero__slogan-yellow\">Hekayəni</span> <em>birlikdə</em> yazaq.»",
+    "home.slogan.aria": "Hekayəni birlikdə yazaq",
+    "home.hero.sub": "Estetika və rahatlığın müasir <em>interyerdə</em> vəhdəti!",
+    "home.hero.btn1": "Layihələrə bax",
+    "home.hero.btn2": "Konsultasiya",
+    "home.hero.scroll": "Aşağı sürüşdür",
+
+    "home.marquee1": "İnteryer Dizayn <i>✦</i> Təmir &amp; Təchizat <i>✦</i> Fasad həlləri <i>✦</i> Müəllif Nəzarəti <i>✦</i> 3D Vizuallaşdırma <i>✦</i>&nbsp;",
+    "home.marquee2": "İnteryer Dizayn <i>✦</i> Təmir &amp; Təchizat <i>✦</i> Eksteryer Dizayn <i>✦</i> Müəllif Nəzarəti <i>✦</i> 3D Vizuallaşdırma <i>✦</i>&nbsp;",
+
+    "home.about.label": "Haqqımızda",
+    "home.about.statement": "Hər məkana özünəməxsus yanaşaraq estetik və zamansız interyerlər yaradırıq",
+    "home.about.caption": "Müasir yemək zonası — yaşayış kompleksi layihəsi",
+    "home.about.videoAria": "Müasir yemək zonası — İNCİ BAROCCO layihəsi",
+    "home.about.p1": "İNCİ GROUP təmir və dizayn şirkətidir. Bizim üçün interyer sadəcə divar, döşəmə və tavan deyil — zövqünüzü xarakterizə edən məkandır.",
+    "home.about.p2": "Konsepsiyadan açar təhvilə qədər bütün prosesi öz üzərimizə götürürük: layihələndirmə, 3D vizuallaşdırma, təmir, təchizat və müəllif nəzarəti və s.",
+    "home.about.stat1": "Çoxsaylı tamamlanmış layihə",
+    "home.about.stat2": "İllik təcrübə",
+    "home.about.stat3": "Nəfərlik komanda",
+    "home.about.team": "Peşəkar komanda",
+
+    "home.styles.label": "Dizayn üslubları",
+    "home.styles.title": "Evinizin hər guşəsi <em>sizin xarakterinizi</em> danışsın",
+    "home.styles.lead": "Bəs siz hansı hekayəni seçirsiniz? — Zərif Neoklassika, Azad Modern yoxsa Ehtişamlı Klassika?",
+    "home.styles.cta": "Gəlin hekayəni birlikdə yazaq.",
+    "home.styles.motto": "«Hekayəni birlikdə yazaq»",
+    "home.styles.mottoAria": "Ana şüar",
+    "home.styles.tabsAria": "Dizayn üslubları",
+
+    "home.st.neo.badge": "01 · Neoklassika",
+    "home.st.neo.title": "Neoklassika",
+    "home.st.neo.slogan": "«Zəriflik və lüksü gündəlik həyatınıza daşıyın»",
+    "home.st.neo.info": "Zamansız zəriflik və müasir rahatlıq bir arada.",
+    "home.st.neo.alt": "Eyni qonaq otağı — Neoklassika üslubu",
+
+    "home.st.mod.badge": "02 · Modern",
+    "home.st.mod.title": "Müasir üslub",
+    "home.st.mod.slogan": "«Gələcəyin evini bu gündən yaşayın»",
+    "home.st.mod.info": "Sadə, funksional və iddialı — artıq detallarla vaxt itirmədən məkanını maksimum səmərəli və stil sahibi etmək istəyənlər üçün.",
+    "home.st.mod.alt": "Eyni qonaq otağı — Modern üslub",
+
+    "home.st.min.badge": "03 · Minimalizm",
+    "home.st.min.title": "Minimalizm",
+    "home.st.min.slogan": "«Sadəliyi dəbdəbəyə çevirərək müasir tərzi yaşayın»",
+    "home.st.min.info": "Az əşya, maksimum hüzur. Evinizdəki vizual səs-küyü unudun və nəfəs alan məkanlar yaradın.",
+    "home.st.min.alt": "Eyni qonaq otağı — Minimalizm",
+
+    "home.st.skan.badge": "04 · Skandinav",
+    "home.st.skan.title": "Skandinav",
+    "home.st.skan.slogan": "«Məkanınızda səmimiyyəti kəşf edin»",
+    "home.st.skan.info": "Evinizə işıq, istilik və təbiətin toxunuşunu gətirin. Günün yorğunluğunu təbii taxta tonları və yumşaq teksturalarla unudun.",
+    "home.st.skan.alt": "Eyni qonaq otağı — Skandinav üslubu",
+
+    "home.st.klas.badge": "05 · Klassika",
+    "home.st.klas.title": "Klassika",
+    "home.st.klas.slogan": "«Mənzilinizə saray dəbdəbəsi qazandırın»",
+    "home.st.klas.info": "Evi sadəcə yaşayış yeri deyil, incəsənət əsəri kimi görənlər üçün. Qızılı naxışlar, dərin elementlər, əzəmətli detallar ilə zamanın fövqündə olan bir stil.",
+    "home.st.klas.alt": "Eyni qonaq otağı — Klassik üslub",
+
+    "home.st.jap.badge": "06 · Japandi",
+    "home.st.jap.title": "Japandi",
+    "home.st.jap.slogan": "«Günün yorğunluğunu qapının arxasında qoyub, hüzur dolu məkanınıza daxil olun»",
+    "home.st.jap.info": "Artıq detallardan uzaq, təbii taxta toxunuşları, alçaq və rahat mebellər ilə evinizə harmoniya qatır, məkanı geniş göstərir. Təbii materiallarla evin havasını dəyişir — zehin yormayan minimalist estetika.",
+    "home.st.jap.alt": "Eyni qonaq otağı — Japandi üslubu",
+
+    "home.st.other.badge": "07 · Digər üslublar",
+    "home.st.other.title": "Digər üslublar",
+    "home.st.other.slogan": "«Sizin hekayəniz bir üsluba sığmırsa — yenisini birlikdə yaradaq»",
+    "home.st.other.info": "Loft, Art Deco, Mediterranean və daha çoxu. Mövcud kataloqdan kənar, sizin xarakterinizə uyğun fərdi kombinasiya da mümkündür.",
+    "home.st.other.btn": "Öz üslubumu danışım",
+
+    "home.tab.neo": "1. Neoklassika",
+    "home.tab.mod": "2. Modern",
+    "home.tab.min": "3. Minimalizm",
+    "home.tab.skan": "4. Skandinav",
+    "home.tab.klas": "5. Klassika",
+    "home.tab.jap": "6. Japandi",
+    "home.tab.other": "7. Digər üslublar",
+
+    "home.svc.label": "Xidmətlər",
+    "home.svc.title": "Başdan-sona <em>tək məsuliyyət</em>",
+    "home.svc.1.name": "İnteryer dizayn layihələndirməsi",
+    "home.svc.1.desc": "Konsepsiya, planlaşdırma, 3D vizuallaşdırma və işçi sənədlər",
+    "home.svc.2.name": "Açar təhvil təmir",
+    "home.svc.2.desc": "Qabaqcıl materiallarla tam təmir və təchizat — vaxtında, zəmanətlə",
+    "home.svc.3.name": "Müəllif nəzarəti",
+    "home.svc.3.desc": "Layihənin hər detalının dizayna tam uyğun icrasına nəzarət",
+    "home.svc.4.name": "Mebel və dekor seçimi",
+    "home.svc.4.desc": "Fərdi sifarişlə mebel, işıqlandırma və aksesuarların komplektləşdirilməsi",
+
+    "home.quote.aria": "Deviz",
+
+    "home.craft.label": "Sənətkarlıq",
+    "home.craft.title": "Əl işi, <em>millimetr</em>",
+    "home.craft.p1": "Dekorativ panellərdən gizli işıqlandırma həllərinə, təbii mərmərdən taxta detallarına qədər hər seçim estetik bütövlük və yüksək keyfiyyət prinsipi ilə həyata keçirilir. Peşəkar komandamız hər mərhələdə layihənin dizayn konsepsiyasına, texniki dəqiqliyinə və ən incə detallarına xüsusi diqqət yetirir.",
+    "home.craft.p2": "Nəticə: kataloqdan yox, xarakterdən danışan interyer.",
+    "home.craft.videoAria": "Divar nişində LED lenta montajı",
+    "home.craft.imgAlt": "Bürünc inlay ilə mərmər lövhənin quraşdırılması",
+    "home.studio.label": "Dizayn studiyamızdan",
+    "home.studio.text": "Material, işıq və proporsiya — layihə masada başlayır.",
+
+    "home.contact.overline": "Yeni layihənizə hazırıq",
+    "home.contact.w1": "HEKAYƏNİ",
+    "home.contact.w2": "birlikdə",
+    "home.contact.w3": "YAZAQ",
+    "home.contact.btn": "Konsultasiya üçün yazın",
+
+    "home.f.navAria": "Alt naviqasiya",
+    "home.f.about": "Haqqımızda",
+    "home.f.styles": "Fasad",
+    "home.f.services": "Xidmətlər",
+    "home.f.projects": "Layihələr",
+    "home.f.process": "Proses",
+    "home.f.contact": "Əlaqə",
+    "home.f.city": "Bakı, Azərbaycan",
+
+    "home.wa.aria": "WhatsApp ilə əlaqə saxlayın",
+    "home.wa.tip": "WhatsApp ilə yazın"
   },
-  // kecid**************************************************
-  // *******88888888888888888888888888888888888
+
+  // ============================ RU ============================
 
   ru: {
     /* NAV */
@@ -637,7 +632,7 @@ const translations = {
     "about.title": "О нас | İnci Group MMC",
     "about.h1": "О нас",
     "about.label": "ИСТОРИЯ",
-        "about.p1": "<strong>«İnci Group MMC»</strong> — компания с более чем 13-летним профессиональным опытом, работающая в сферах ремонта и строительства, дизайна интерьера и экстерьера. За время деятельности, соединяя современные архитектурные и дизайнерские подходы с высококачественным исполнением, мы создали разные по характеру и функциональные пространства.",
+    "about.p1": "<strong>«İnci Group MMC»</strong> — компания с более чем 13-летним профессиональным опытом, работающая в сферах ремонта и строительства, дизайна интерьера и экстерьера. За время деятельности, соединяя современные архитектурные и дизайнерские подходы с высококачественным исполнением, мы создали разные по характеру и функциональные пространства.",
     "about.p2": "Наша главная цель — с учётом пожеланий и ожиданий клиентов формировать эстетичные, комфортные и функциональные пространства, сохраняя в каждом проекте стандарты совершенства и качества. Мы предлагаем комплексные решения — от дизайна и проектирования до ремонтно-строительных работ.",
     "about.p3": "В İnci Group MMC мы индивидуально подходим к каждому проекту, используя современные технологии, качественные материалы и опыт нашей профессиональной команды. Перенося знания и опыт, накопленные за годы работы, в каждый новый проект, мы продолжаем выстраивать надёжное и долгосрочное сотрудничество с клиентами.",
 
@@ -771,56 +766,58 @@ const translations = {
     "fs.q.notes.ph": "Ваши пожелания по проекту...",
     "fs.q.submit": "Заказать бесплатную смету",
     "fs.q.success": "Ваша заявка принята! Мы скоро свяжемся с вами.",
+
     /* СТРАНИЦА УСЛУГ */
-"services.hero.title": "Наши услуги",
-"services.hero.subtitle": "В İnci Group мы воплощаем пространства вашей мечты с помощью профессиональных архитектурных, строительных и фасадных решений.",
+    "services.hero.title": "Наши услуги",
+    "services.hero.subtitle": "В İnci Group мы воплощаем пространства вашей мечты с помощью профессиональных архитектурных, строительных и фасадных решений.",
 
-"services.filter.all": "Все",
-"services.filter.interior": "Дизайн интерьера",
-"services.filter.exterior": "Дизайн экстерьера",
-"services.filter.facade": "Фасадные решения",
+    "services.filter.all": "Все",
+    "services.filter.interior": "Дизайн интерьера",
+    "services.filter.exterior": "Дизайн экстерьера",
+    "services.filter.facade": "Фасадные решения",
 
-"services.interior.title": "Дизайн интерьера и ремонт",
-"services.interior.item1": "Индивидуальный концептуальный дизайн и 3D-визуализация",
-"services.interior.item2": "Подбор элитной мебели, освещения и декора",
-"services.interior.item3": "Ремонтные и отделочные работы под ключ с гарантией",
+    "services.interior.title": "Дизайн интерьера и ремонт",
+    "services.interior.item1": "Индивидуальный концептуальный дизайн и 3D-визуализация",
+    "services.interior.item2": "Подбор элитной мебели, освещения и декора",
+    "services.interior.item3": "Ремонтные и отделочные работы под ключ с гарантией",
 
-"services.exterior.title": "Дизайн экстерьера",
-"services.exterior.item1": "Проектирование экстерьера частных вилл, резиденций и объектов",
-"services.exterior.item2": "Фотореалистичная 3D-визуализация и разработка фасада",
-"services.exterior.item3": "Точный подбор материалов по стилю и расчёт стоимости фасада",
+    "services.exterior.title": "Дизайн экстерьера",
+    "services.exterior.item1": "Проектирование экстерьера частных вилл, резиденций и объектов",
+    "services.exterior.item2": "Фотореалистичная 3D-визуализация и разработка фасада",
+    "services.exterior.item3": "Точный подбор материалов по стилю и расчёт стоимости фасада",
 
-"services.facade.title": "Фасадные решения",
-"services.facade.item1": "Фасады из аглая, кабанчика, композита и современного стекла",
-"services.facade.item2": "Утепление фасадов и эстетическая ночная подсветка",
-"services.facade.item3": "Подбор премиальных материалов, устойчивых к погодным условиям",
+    "services.facade.title": "Фасадные решения",
+    "services.facade.item1": "Фасады из аглая, кабанчика, композита и современного стекла",
+    "services.facade.item2": "Утепление фасадов и эстетическая ночная подсветка",
+    "services.facade.item3": "Подбор премиальных материалов, устойчивых к погодным условиям",
 
-"services.learn": "Подробнее",
+    "services.learn": "Подробнее",
 
-"services.why.title": "Почему İnci Group?",
-"services.why.item1.bold": "Профессиональная команда:",
-"services.why.item1.text": "Опытная команда архитекторов и инженеров",
-"services.why.item2.bold": "Соблюдение сроков:",
-"services.why.item2.text": "Сдача проектов в сроки, предусмотренные договором",
-"services.why.item3.bold": "Гарантия качества:",
-"services.why.item3.text": "Материалы, соответствующие высоким стандартам",
-"services.why.item4.bold": "Прозрачная смета:",
-"services.why.item4.text": "Точное планирование бюджета без скрытых расходов",
-"services.contact": "Связаться с нами",
+    "services.why.title": "Почему İnci Group?",
+    "services.why.item1.bold": "Профессиональная команда:",
+    "services.why.item1.text": "Опытная команда архитекторов и инженеров",
+    "services.why.item2.bold": "Соблюдение сроков:",
+    "services.why.item2.text": "Сдача проектов в сроки, предусмотренные договором",
+    "services.why.item3.bold": "Гарантия качества:",
+    "services.why.item3.text": "Материалы, соответствующие высоким стандартам",
+    "services.why.item4.bold": "Прозрачная смета:",
+    "services.why.item4.text": "Точное планирование бюджета без скрытых расходов",
+    "services.contact": "Связаться с нами",
 
-"services.faq.title": "Часто задаваемые вопросы",
-"services.faq.q1": "1. Сколько времени занимает разработка дизайн-проекта?",
-"services.faq.a1": "В зависимости от площади помещения и выбранного стиля разработка дизайн-проекта в среднем занимает 15–30 дней.",
-"services.faq.q2": "2. Предоставляете ли вы гарантию на ремонтные работы?",
-"services.faq.a2": "Да, на все выполненные нами ремонтные работы предоставляется гарантия на основании официального договора.",
-"services.faq.q3": "3. Как рассчитывается стоимость?",
-"services.faq.a3": "Стоимость рассчитывается индивидуально в виде сметы с учётом площади помещения, выбранных материалов и сложности работ.",
+    "services.faq.title": "Часто задаваемые вопросы",
+    "services.faq.q1": "1. Сколько времени занимает разработка дизайн-проекта?",
+    "services.faq.a1": "В зависимости от площади помещения и выбранного стиля разработка дизайн-проекта в среднем занимает 15–30 дней.",
+    "services.faq.q2": "2. Предоставляете ли вы гарантию на ремонтные работы?",
+    "services.faq.a2": "Да, на все выполненные нами ремонтные работы предоставляется гарантия на основании официального договора.",
+    "services.faq.q3": "3. Как рассчитывается стоимость?",
+    "services.faq.a3": "Стоимость рассчитывается индивидуально в виде сметы с учётом площади помещения, выбранных материалов и сложности работ.",
 
-"services.cta.title": "Давайте создадим ваш проект вместе",
-"services.cta.text": "Получите бесплатную консультацию и предварительную смету на дизайн интерьера, строительные или фасадные работы.",
-"services.cta.button": "Получить консультацию",
-   
- "minimalist.title": "Минималистичный дизайн | İnci Group",
+    "services.cta.title": "Давайте создадим ваш проект вместе",
+    "services.cta.text": "Получите бесплатную консультацию и предварительную смету на дизайн интерьера, строительные или фасадные работы.",
+    "services.cta.button": "Получить консультацию",
+
+    /* MINIMALIST */
+    "minimalist.title": "Минималистичный дизайн | İnci Group",
 
     "minimalist.hero.alt": "Современный дизайн интерьера",
     "minimalist.hero.subtitle": "КОЛЛЕКЦИЯ",
@@ -871,19 +868,18 @@ const translations = {
     "minimalist.youth.alt2": "Модель молодёжной комнаты 2",
     "minimalist.youth.title": "Дизайн молодёжной комнаты",
     "minimalist.youth.text": "Эргономичное разделение учебной и зоны отдыха, современная мебель и динамичный стиль. Мы создаём комфортное современное пространство с функциональными системами хранения и продуманным освещением, учитывая индивидуальные предпочтения.",
-     // HERO
+
+    /* MODERN */
     "modern.title": "Современные модели | İnci Group",
     "modern.heroAlt": "Современный дизайн интерьера",
     "modern.collection": "КОЛЛЕКЦИЯ",
     "modern.heading": "Современные модели",
     "modern.contact": "Записаться на консультацию",
 
-    // COMMON
     "modern.discover": "ОТКРЫТЬ",
     "modern.prev": "Предыдущее изображение",
     "modern.next": "Следующее изображение",
 
-    // LIVING ROOM
     "modern.livingTitle": "Дизайн гостиной",
     "modern.livingText": "Ощущение простора, современные формы мебели и продуманные сценарии освещения. Благодаря изысканной цветовой палитре, акцентным стенам и качественному текстилю мы создаём в вашей гостиной элегантную и современную атмосферу.",
 
@@ -892,7 +888,6 @@ const translations = {
     "modern.livingAlt3": "Модель гостиной 3",
     "modern.livingAlt4": "Модель гостиной 4",
 
-    // BEDROOM
     "modern.bedroomTitle": "Дизайн спальни",
     "modern.bedroomText": "Современные формы мебели, скрытая LED-подсветка и изысканная цветовая палитра. Мягкое изголовье кровати, функциональный гардероб и акцентные стены обеспечивают максимальный комфорт и современный стиль вашей спальни.",
 
@@ -900,7 +895,6 @@ const translations = {
     "modern.bedroomAlt2": "Модель спальни 2",
     "modern.bedroomAlt3": "Модель спальни 3",
 
-    // KITCHEN
     "modern.kitchenTitle": "Дизайн кухни",
     "modern.kitchenText": "Минималистичные фасады без ручек, встроенная бытовая техника и лаконичные линии. Благодаря функциональным системам хранения, качественным материалам столешниц и продуманному освещению мы создаём на вашей кухне современную и комфортную атмосферу.",
 
@@ -909,7 +903,6 @@ const translations = {
     "modern.kitchenAlt3": "Модель кухни 3",
     "modern.kitchenAlt4": "Модель кухни 4",
 
-    // BATHROOM
     "modern.bathroomTitle": "Дизайн ванной комнаты",
     "modern.bathroomText": "Встроенные сантехнические системы, скрытая LED-подсветка и крупноформатная плитка. Изысканные оттенки, стеклянная душевая кабина и функциональная подвесная мебель создают современную и комфортную атмосферу в вашей ванной комнате.",
 
@@ -918,7 +911,6 @@ const translations = {
     "modern.bathroomAlt3": "Модель ванной комнаты 3",
     "modern.bathroomAlt4": "Модель ванной комнаты 4",
 
-    // HALL
     "modern.hallTitle": "Дизайн прихожей",
     "modern.hallText": "Эргономичная планировка входной зоны и функциональные шкафы для одежды и обуви. Большие зеркальные панели, акцентное освещение и износостойкие материалы помогают создать просторную и аккуратную прихожую.",
 
@@ -926,14 +918,12 @@ const translations = {
     "modern.hallAlt2": "Модель прихожей 2",
     "modern.hallAlt3": "Модель прихожей 3",
 
-    // YOUTH ROOM
     "modern.youthTitle": "Дизайн молодёжной комнаты",
     "modern.youthText": "Динамичные линии, эргономичный рабочий стол и комфортная зона отдыха. Продуманные системы хранения, специальные сценарии LED-освещения и современная цветовая палитра помогают создать функциональное пространство, отражающее индивидуальность молодого человека.",
 
     "modern.youthAlt1": "Модель молодёжной комнаты 1",
     "modern.youthAlt2": "Модель молодёжной комнаты 2",
 
-    // FOOTER
     "modern.footerNav": "Нижняя навигация",
     "modern.footerAbout": "О нас",
     "modern.footerStyles": "Стили",
@@ -943,18 +933,18 @@ const translations = {
     "modern.footerContact": "Контакты",
     "modern.copyright": "Инци Групп ООО. Все права защищены.",
     "modern.location": "Баку, Азербайджан",
+
+    /* НЕОКЛАССИКА */
     "neoclassic.title": "Неоклассический дизайн | İnci Group",
     "neoclassic.heroAlt": "Неоклассический дизайн интерьера",
     "neoclassic.collection": "КОЛЛЕКЦИЯ",
     "neoclassic.heading": "Неоклассический дизайн",
     "neoclassic.contact": "Записаться на консультацию",
 
-    // COMMON
     "neoclassic.discover": "ОТКРЫТЬ",
     "neoclassic.prev": "Предыдущее изображение",
     "neoclassic.next": "Следующее изображение",
 
-    // LIVING ROOM
     "neoclassic.livingTitle": "Дизайн гостиной в неоклассическом стиле",
     "neoclassic.livingText": "Изящные люстры, симметричные линии и элегантные декоративные молдинги. Гармоничное сочетание современного комфорта и классической роскоши, богатые фактуры и неподвластная времени эстетика создают особую атмосферу в вашей гостиной.",
 
@@ -962,7 +952,6 @@ const translations = {
     "neoclassic.livingAlt2": "Неоклассическая гостиная, модель 2",
     "neoclassic.livingAlt3": "Неоклассическая гостиная, модель 3",
 
-    // BEDROOM
     "neoclassic.bedroomTitle": "Дизайн спальни в неоклассическом стиле",
     "neoclassic.bedroomText": "Изящные молдинги, кровать с мягким текстильным изголовьем и симметричные решения освещения. Гармония пастельных оттенков и благородных фактур создаёт в вашей спальне спокойную, роскошную и уютную атмосферу.",
 
@@ -970,7 +959,6 @@ const translations = {
     "neoclassic.bedroomAlt2": "Неоклассическая спальня, модель 2",
     "neoclassic.bedroomAlt3": "Неоклассическая спальня, модель 3",
 
-    // KITCHEN
     "neoclassic.kitchenTitle": "Дизайн кухни в неоклассическом стиле",
     "neoclassic.kitchenText": "Мебельные фасады с фрезерованными рамками, центральный остров и изысканные мраморные фактуры. Сочетание современной эргономики и классических деталей, качественная фурнитура и эстетичное освещение создают роскошную атмосферу на вашей кухне.",
 
@@ -978,7 +966,6 @@ const translations = {
     "neoclassic.kitchenAlt2": "Неоклассическая кухня, модель 2",
     "neoclassic.kitchenAlt3": "Неоклассическая кухня, модель 3",
 
-    // BATHROOM
     "neoclassic.bathroomTitle": "Дизайн ванной комнаты в неоклассическом стиле",
     "neoclassic.bathroomText": "Дизайн кабинета, который делает рабочее пространство одновременно солидным и комфортным. Стол, книжные полки и системы хранения размещаются с учётом эргономики.",
 
@@ -986,13 +973,11 @@ const translations = {
     "neoclassic.bathroomAlt2": "Неоклассическая ванная комната, модель 2",
     "neoclassic.bathroomAlt3": "Неоклассическая ванная комната, модель 3",
 
-    // CORRIDOR
     "neoclassic.corridorTitle": "Дизайн прихожей в неоклассическом стиле",
     "neoclassic.corridorText": "Настенные молдинги, большие зеркала в рамах и симметричное освещение с помощью люстр. Изящные шкафы для одежды, напольные покрытия с мраморной фактурой и элегантные консоли создают роскошную и стильную входную зону.",
 
     "neoclassic.corridorAlt1": "Неоклассическая прихожая, модель 1",
 
-    // YOUTH ROOM
     "neoclassic.youthTitle": "Дизайн молодёжной комнаты в неоклассическом стиле",
     "neoclassic.youthText": "Изящные декоративные молдинги, функциональная мебель с классическими линиями и пастельные оттенки. Эргономичный рабочий стол, уютная зона отдыха и эстетичное освещение помогают создать для молодёжи одновременно элегантное и комфортное пространство.",
 
@@ -1000,7 +985,6 @@ const translations = {
     "neoclassic.youthAlt2": "Неоклассическая молодёжная комната, модель 2",
     "neoclassic.youthAlt3": "Неоклассическая молодёжная комната, модель 3",
 
-    // FOOTER
     "neoclassic.footerNav": "Нижняя навигация",
     "neoclassic.footerAbout": "О нас",
     "neoclassic.footerStyles": "Стили",
@@ -1010,6 +994,8 @@ const translations = {
     "neoclassic.footerContact": "Контакты",
     "neoclassic.copyright": "Инци Групп ООО. Все права защищены.",
     "neoclassic.location": "Баку, Азербайджан",
+
+    /* КЛАССИКА */
     "classic.pageTitle": "Современные модели | İnci Group",
     "classic.heroAlt": "Дизайн классического интерьера",
     "classic.collection": "КОЛЛЕКЦИЯ",
@@ -1076,7 +1062,9 @@ const translations = {
     "classic.footerContact": "Контакты",
     "classic.copyright": "Инци Групп ООО. Все права защищены.",
     "classic.location": "Баку, Азербайджан",
-     "contact.pageTitle": "Контакты | İnci Group",
+
+    /* КОНТАКТЫ */
+    "contact.pageTitle": "Контакты | İnci Group",
     "contact.overline": "Мы готовы к вашему новому проекту",
     "contact.titleFirst": "ДАВАЙТЕ",
     "contact.titleItalic": "вместе",
@@ -1102,133 +1090,134 @@ const translations = {
     "contact.footerContact": "Контакты",
     "contact.copyright": "Инци Групп ООО. Все права защищены.",
     "contact.location": "Баку, Азербайджан",
-    "home.title": "İnciGroupDesign — Дизайн интерьера и ремонт",
-"home.skip": "Перейти к содержимому",
- 
-"home.hero.l0": "Пусть каждый уголок вашего дома говорит о вашем характере!",
-"home.hero.l1": "А какую историю выберете вы?",
-"home.hero.l2": "Изысканная неоклассика, свободный модерн<br><em>или</em><br>величественная классика?",
-"home.slogan": "«Давайте напишем историю <em>вместе</em>.»",
-"home.slogan.hero": "«Давайте напишем <span class=\"hero__slogan-yellow\">историю</span> <em>вместе</em>.»",
-"home.slogan.aria": "Давайте напишем историю вместе",
-"home.hero.sub": "Единство эстетики и комфорта в современном <em>интерьере</em>!",
-"home.hero.btn1": "Смотреть проекты",
-"home.hero.btn2": "Консультация",
-"home.hero.scroll": "Листайте вниз",
- 
-"home.marquee1": "Дизайн интерьера <i>✦</i> Ремонт и комплектация <i>✦</i> Фасадные решения <i>✦</i> Авторский надзор <i>✦</i> 3D-визуализация <i>✦</i>&nbsp;",
-"home.marquee2": "Дизайн интерьера <i>✦</i> Ремонт и комплектация <i>✦</i> Дизайн экстерьера <i>✦</i> Авторский надзор <i>✦</i> 3D-визуализация <i>✦</i>&nbsp;",
- 
-"home.about.label": "О нас",
-"home.about.statement": "Подходя к каждому пространству индивидуально, мы соединяем современный дизайн с изящными деталями и создаём эстетичные интерьеры вне времени",
-"home.about.caption": "Современная обеденная зона — проект жилого комплекса",
-"home.about.videoAria": "Современная обеденная зона — проект İNCİ BAROCCO",
-"home.about.p1": "İNCİ GROUP — компания по дизайну интерьера и ремонту. Для нас интерьер — это не просто стены, пол и потолок, а атмосфера, в которой человек живёт каждый день.",
-"home.about.p2": "От концепции до сдачи «под ключ» мы берём на себя весь процесс: проектирование, 3D-визуализацию, ремонт, комплектацию и авторский надзор.",
-"home.about.stat1": "Завершённых проектов",
-"home.about.stat2": "Лет опыта",
-"home.about.stat3": "Человек в команде",
- 
-"home.styles.label": "Стили дизайна",
-"home.styles.title": "Пусть каждый уголок вашего дома говорит <em>о вашем характере</em>",
-"home.styles.lead": "А какую историю выберете вы? — Изысканная неоклассика? Свободный модерн? Величественная классика?",
-"home.styles.cta": "Давайте напишем историю вместе.",
-"home.styles.motto": "«Давайте напишем историю вместе»",
-"home.styles.mottoAria": "Главный девиз",
-"home.styles.tabsAria": "Стили дизайна",
- 
-"home.st.neo.badge": "01 · Неоклассика",
-"home.st.neo.title": "Неоклассика",
-"home.st.neo.slogan": "«Принесите изящество и роскошь в вашу повседневную жизнь»",
-"home.st.neo.info": "Вневременная изысканность и современный комфорт в одном.",
-"home.st.neo.alt": "Одна и та же гостиная — стиль неоклассика",
- 
-"home.st.mod.badge": "02 · Модерн",
-"home.st.mod.title": "Современный стиль",
-"home.st.mod.slogan": "«Живите в доме будущего уже сегодня»",
-"home.st.mod.info": "Простой, функциональный и амбициозный — для тех, кто хочет сделать пространство максимально эффективным и стильным, не тратя время на лишние детали.",
-"home.st.mod.alt": "Одна и та же гостиная — стиль модерн",
- 
-"home.st.min.badge": "03 · Минимализм",
-"home.st.min.title": "Минимализм",
-"home.st.min.slogan": "«Превратите простоту в роскошь и живите в современном стиле»",
-"home.st.min.info": "Меньше вещей — больше покоя. Забудьте о визуальном шуме в доме и создайте пространства, в которых можно дышать.",
-"home.st.min.alt": "Одна и та же гостиная — минимализм",
- 
-"home.st.skan.badge": "04 · Скандинавский",
-"home.st.skan.title": "Скандинавский",
-"home.st.skan.slogan": "«Откройте для себя уют в своём пространстве»",
-"home.st.skan.info": "Впустите в дом свет, тепло и прикосновение природы. Забудьте об усталости дня среди натуральных древесных тонов и мягких текстур.",
-"home.st.skan.alt": "Одна и та же гостиная — скандинавский стиль",
- 
-"home.st.klas.badge": "05 · Классика",
-"home.st.klas.title": "Классика",
-"home.st.klas.slogan": "«Подарите своей квартире дворцовую роскошь»",
-"home.st.klas.info": "Для тех, кто видит в доме не просто жильё, а произведение искусства. Золотые узоры, глубокие элементы и величественные детали — стиль вне времени.",
-"home.st.klas.alt": "Одна и та же гостиная — классический стиль",
- 
-"home.st.jap.badge": "06 · Джапанди",
-"home.st.jap.title": "Джапанди",
-"home.st.jap.slogan": "«Оставьте усталость дня за дверью и войдите в пространство, полное покоя»",
-"home.st.jap.info": "Без лишних деталей, с натуральным деревом и низкой удобной мебелью он приносит в дом гармонию и визуально расширяет пространство. Натуральные материалы меняют атмосферу дома — минималистичная эстетика, не утомляющая разум.",
-"home.st.jap.alt": "Одна и та же гостиная — стиль джапанди",
- 
-"home.st.other.badge": "07 · Другие стили",
-"home.st.other.title": "Другие стили",
-"home.st.other.slogan": "«Если ваша история не вписывается в один стиль — создадим новый вместе»",
-"home.st.other.info": "Лофт, ар-деко, средиземноморский и многое другое. Возможно и индивидуальное сочетание вне каталога, соответствующее вашему характеру.",
-"home.st.other.btn": "Расскажу о своём стиле",
- 
-"home.tab.neo": "1. Неоклассика",
-"home.tab.mod": "2. Модерн",
-"home.tab.min": "3. Минимализм",
-"home.tab.skan": "4. Скандинавский",
-"home.tab.klas": "5. Классика",
-"home.tab.jap": "6. Джапанди",
-"home.tab.other": "7. Другие стили",
- 
-"home.svc.label": "Услуги",
-"home.svc.title": "От начала до конца — <em>единая ответственность</em>",
-"home.svc.1.name": "Проектирование дизайна интерьера",
-"home.svc.1.desc": "Концепция, планировка, 3D-визуализация и рабочая документация",
-"home.svc.2.name": "Ремонт «под ключ»",
-"home.svc.2.desc": "Полный ремонт и комплектация передовыми материалами — в срок и с гарантией",
-"home.svc.3.name": "Авторский надзор",
-"home.svc.3.desc": "Контроль за точным соответствием исполнения каждой детали проекта дизайну",
-"home.svc.4.name": "Подбор мебели и декора",
-"home.svc.4.desc": "Комплектация мебелью на заказ, освещением и аксессуарами",
- 
-"home.quote.aria": "Девиз",
- 
-"home.craft.label": "Мастерство",
-"home.craft.title": "Ручная работа, <em>до миллиметра</em>",
-"home.craft.p1": "Декоративные панели, скрытые светодиодные линии, натуральный мрамор и дерево — мы работаем с каждым материалом на своём месте и по правилам. Наши ремонтные бригады следуют каждому миллиметру проекта под контролем дизайнера.",
-"home.craft.p2": "Результат: интерьер, говорящий о характере, а не о каталоге.",
-"home.craft.videoAria": "Монтаж светодиодной ленты в стенной нише",
-"home.craft.imgAlt": "Установка мраморной плиты с бронзовой инкрустацией",
-"home.studio.label": "Из нашей дизайн-студии",
-"home.studio.text": "Материал, свет и пропорции — проект начинается за столом.",
- 
-"home.contact.overline": "Готовы к вашему новому проекту",
-"home.contact.w1": "НАПИШЕМ",
-"home.contact.w2": "вместе",
-"home.contact.w3": "ИСТОРИЮ",
-"home.contact.btn": "Напишите нам для консультации",
- 
-"home.f.navAria": "Нижняя навигация",
-"home.f.about": "О нас",
-"home.f.styles": "Стили",
-"home.f.services": "Услуги",
-"home.f.projects": "Проекты",
-"home.f.process": "Процесс",
-"home.f.contact": "Контакты",
-"home.f.city": "Баку, Азербайджан",
- 
-"home.wa.aria": "Свяжитесь с нами в WhatsApp",
-"home.wa.tip": "Напишите в WhatsApp",
 
+    /* ГЛАВНАЯ */
+    "home.title": "İnciGroupDesign — Дизайн интерьера и ремонт",
+    "home.skip": "Перейти к содержимому",
+
+    "home.hero.l0": "Пусть каждый уголок вашего дома говорит о вашем характере!",
+    "home.hero.l1": "А какую историю выберете вы?",
+    "home.hero.l2": "Изысканная неоклассика, свободный модерн<br><em>или</em><br>величественная классика?",
+    "home.slogan": "«Давайте напишем историю <em>вместе</em>.»",
+    "home.slogan.hero": "«Давайте напишем <span class=\"hero__slogan-yellow\">историю</span> <em>вместе</em>.»",
+    "home.slogan.aria": "Давайте напишем историю вместе",
+    "home.hero.sub": "Единство эстетики и комфорта в современном <em>интерьере</em>!",
+    "home.hero.btn1": "Смотреть проекты",
+    "home.hero.btn2": "Консультация",
+    "home.hero.scroll": "Листайте вниз",
+
+    "home.marquee1": "Дизайн интерьера <i>✦</i> Ремонт и комплектация <i>✦</i> Фасадные решения <i>✦</i> Авторский надзор <i>✦</i> 3D-визуализация <i>✦</i>&nbsp;",
+    "home.marquee2": "Дизайн интерьера <i>✦</i> Ремонт и комплектация <i>✦</i> Дизайн экстерьера <i>✦</i> Авторский надзор <i>✦</i> 3D-визуализация <i>✦</i>&nbsp;",
+
+    "home.about.label": "О нас",
+    "home.about.statement": "Подходя к каждому пространству индивидуально, мы соединяем современный дизайн с изящными деталями и создаём эстетичные интерьеры вне времени",
+    "home.about.caption": "Современная обеденная зона — проект жилого комплекса",
+    "home.about.videoAria": "Современная обеденная зона — проект İNCİ BAROCCO",
+    "home.about.p1": "İNCİ GROUP — компания по дизайну интерьера и ремонту. Для нас интерьер — это не просто стены, пол и потолок, а атмосфера, в которой человек живёт каждый день.",
+    "home.about.p2": "От концепции до сдачи «под ключ» мы берём на себя весь процесс: проектирование, 3D-визуализацию, ремонт, комплектацию и авторский надзор.",
+    "home.about.stat1": "Множество завершённых проектов",
+    "home.about.stat2": "Лет опыта",
+    "home.about.stat3": "Человек в команде",
+    "home.about.team": "Профессиональная команда",
+
+    "home.styles.label": "Стили дизайна",
+    "home.styles.title": "Пусть каждый уголок вашего дома говорит <em>о вашем характере</em>",
+    "home.styles.lead": "А какую историю выберете вы? — Изысканная неоклассика? Свободный модерн? Величественная классика?",
+    "home.styles.cta": "Давайте напишем историю вместе.",
+    "home.styles.motto": "«Давайте напишем историю вместе»",
+    "home.styles.mottoAria": "Главный девиз",
+    "home.styles.tabsAria": "Стили дизайна",
+
+    "home.st.neo.badge": "01 · Неоклассика",
+    "home.st.neo.title": "Неоклассика",
+    "home.st.neo.slogan": "«Принесите изящество и роскошь в вашу повседневную жизнь»",
+    "home.st.neo.info": "Вневременная изысканность и современный комфорт в одном.",
+    "home.st.neo.alt": "Одна и та же гостиная — стиль неоклассика",
+
+    "home.st.mod.badge": "02 · Модерн",
+    "home.st.mod.title": "Современный стиль",
+    "home.st.mod.slogan": "«Живите в доме будущего уже сегодня»",
+    "home.st.mod.info": "Простой, функциональный и амбициозный — для тех, кто хочет сделать пространство максимально эффективным и стильным, не тратя время на лишние детали.",
+    "home.st.mod.alt": "Одна и та же гостиная — стиль модерн",
+
+    "home.st.min.badge": "03 · Минимализм",
+    "home.st.min.title": "Минимализм",
+    "home.st.min.slogan": "«Превратите простоту в роскошь и живите в современном стиле»",
+    "home.st.min.info": "Меньше вещей — больше покоя. Забудьте о визуальном шуме в доме и создайте пространства, в которых можно дышать.",
+    "home.st.min.alt": "Одна и та же гостиная — минимализм",
+
+    "home.st.skan.badge": "04 · Скандинавский",
+    "home.st.skan.title": "Скандинавский",
+    "home.st.skan.slogan": "«Откройте для себя уют в своём пространстве»",
+    "home.st.skan.info": "Впустите в дом свет, тепло и прикосновение природы. Забудьте об усталости дня среди натуральных древесных тонов и мягких текстур.",
+    "home.st.skan.alt": "Одна и та же гостиная — скандинавский стиль",
+
+    "home.st.klas.badge": "05 · Классика",
+    "home.st.klas.title": "Классика",
+    "home.st.klas.slogan": "«Подарите своей квартире дворцовую роскошь»",
+    "home.st.klas.info": "Для тех, кто видит в доме не просто жильё, а произведение искусства. Золотые узоры, глубокие элементы и величественные детали — стиль вне времени.",
+    "home.st.klas.alt": "Одна и та же гостиная — классический стиль",
+
+    "home.st.jap.badge": "06 · Джапанди",
+    "home.st.jap.title": "Джапанди",
+    "home.st.jap.slogan": "«Оставьте усталость дня за дверью и войдите в пространство, полное покоя»",
+    "home.st.jap.info": "Без лишних деталей, с натуральным деревом и низкой удобной мебелью он приносит в дом гармонию и визуально расширяет пространство. Натуральные материалы меняют атмосферу дома — минималистичная эстетика, не утомляющая разум.",
+    "home.st.jap.alt": "Одна и та же гостиная — стиль джапанди",
+
+    "home.st.other.badge": "07 · Другие стили",
+    "home.st.other.title": "Другие стили",
+    "home.st.other.slogan": "«Если ваша история не вписывается в один стиль — создадим новый вместе»",
+    "home.st.other.info": "Лофт, ар-деко, средиземноморский и многое другое. Возможно и индивидуальное сочетание вне каталога, соответствующее вашему характеру.",
+    "home.st.other.btn": "Расскажу о своём стиле",
+
+    "home.tab.neo": "1. Неоклассика",
+    "home.tab.mod": "2. Модерн",
+    "home.tab.min": "3. Минимализм",
+    "home.tab.skan": "4. Скандинавский",
+    "home.tab.klas": "5. Классика",
+    "home.tab.jap": "6. Джапанди",
+    "home.tab.other": "7. Другие стили",
+
+    "home.svc.label": "Услуги",
+    "home.svc.title": "От начала до конца — <em>единая ответственность</em>",
+    "home.svc.1.name": "Проектирование дизайна интерьера",
+    "home.svc.1.desc": "Концепция, планировка, 3D-визуализация и рабочая документация",
+    "home.svc.2.name": "Ремонт «под ключ»",
+    "home.svc.2.desc": "Полный ремонт и комплектация передовыми материалами — в срок и с гарантией",
+    "home.svc.3.name": "Авторский надзор",
+    "home.svc.3.desc": "Контроль за точным соответствием исполнения каждой детали проекта дизайну",
+    "home.svc.4.name": "Подбор мебели и декора",
+    "home.svc.4.desc": "Комплектация мебелью на заказ, освещением и аксессуарами",
+
+    "home.quote.aria": "Девиз",
+
+    "home.craft.label": "Мастерство",
+    "home.craft.title": "Ручная работа, <em>до миллиметра</em>",
+    "home.craft.p1": "Декоративные панели, скрытые светодиодные линии, натуральный мрамор и дерево — мы работаем с каждым материалом на своём месте и по правилам. Наши ремонтные бригады следуют каждому миллиметру проекта под контролем дизайнера.",
+    "home.craft.p2": "Результат: интерьер, говорящий о характере, а не о каталоге.",
+    "home.craft.videoAria": "Монтаж светодиодной ленты в стенной нише",
+    "home.craft.imgAlt": "Установка мраморной плиты с бронзовой инкрустацией",
+    "home.studio.label": "Из нашей дизайн-студии",
+    "home.studio.text": "Материал, свет и пропорции — проект начинается за столом.",
+
+    "home.contact.overline": "Готовы к вашему новому проекту",
+    "home.contact.w1": "НАПИШЕМ",
+    "home.contact.w2": "вместе",
+    "home.contact.w3": "ИСТОРИЮ",
+    "home.contact.btn": "Напишите нам для консультации",
+
+    "home.f.navAria": "Нижняя навигация",
+    "home.f.about": "О нас",
+    "home.f.styles": "Стили",
+    "home.f.services": "Услуги",
+    "home.f.projects": "Проекты",
+    "home.f.process": "Процесс",
+    "home.f.contact": "Контакты",
+    "home.f.city": "Баку, Азербайджан",
+
+    "home.wa.aria": "Свяжитесь с нами в WhatsApp",
+    "home.wa.tip": "Напишите в WhatsApp"
   }
-  
 };
 
 const flags = {
@@ -1260,19 +1249,24 @@ function setLang(lang) {
     if (text !== undefined) el.placeholder = text;
   });
 
-    // aria-label
+  // aria-label
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
     const text = translations[lang][el.dataset.i18nAria];
     if (text !== undefined) el.setAttribute("aria-label", text);
   });
-  
+
+  // img alt
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    const text = translations[lang][el.dataset.i18nAlt];
+    if (text !== undefined) el.setAttribute("alt", text);
+  });
+
   const current = document.querySelector(".language-dropdown__current");
   if (current) {
     current.querySelector("img").src = flags[lang];
     current.querySelector("span").textContent = translations[lang]["lang." + lang];
   }
 }
-
 
 document.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-lang]");

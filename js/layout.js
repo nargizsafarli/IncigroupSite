@@ -78,7 +78,7 @@ document.getElementById("site-header").innerHTML = `
 
   <nav class="mobile-menu__nav">
    <a href="index.html" class="mobile-menu__link" data-i18n="nav.home"></a>
-    <a href="haqqimizda.html" class="mobile-menu__link" data-i18n="nav.about"></a>
+   
 
     <!-- INTERYER -->
     <div class="mobile-menu__styles">
@@ -98,9 +98,9 @@ document.getElementById("site-header").innerHTML = `
 
     <!-- FASAD -->
     <a href="fasad.html" class="mobile-menu__link" data-i18n="nav.facade"></a>
-
+     <a href="haqqimizda.html" class="mobile-menu__link" data-i18n="nav.about"></a>
     <a href="xidmetler.html" class="mobile-menu__link" data-i18n="nav.services"></a>
-    <a href="proses.html" class="mobile-menu__link" data-i18n="nav.process"></a>
+   
   </nav>
 
   <div class="mobile-menu__social">
