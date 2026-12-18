@@ -749,7 +749,7 @@ html {
     overflow: hidden;
 }
 
-.fs-vcard__thumb {
+/* .fs-vcard__thumb {
     position: relative;
     height: 16rem;
     overflow: hidden;
@@ -761,8 +761,28 @@ html {
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+} */
+.fs-vcard__thumb {
+    position: relative;
+    height: 16rem;
+    overflow: hidden;
+    cursor: pointer;
+    background: #000;
 }
 
+.fs-vcard__thumb img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+/* .fs-vcard__thumb img {
+    object-position: center 10%;
+} */
 .fs-vcard:hover .fs-vcard__thumb img {
     transform: scale(1.05);
 }
