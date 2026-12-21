@@ -212,12 +212,28 @@
     align-items: center;
 }
 .inci-faq-answer {
-    padding: 0 20px 16px;
+    /* JS display:none/block yazır; animasiya üçün həmişə block saxlayırıq */
+    display: block !important;
+    max-height: 0;
+    padding: 0 20px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
     color: var(--inci-muted);
     font-size: 14px;
-    display: none;
-    border-top: 1px solid rgba(255,255,255,0.05);
-    padding-top: 12px;
+    border-top: 0 solid rgba(255,255,255,0.05);
+    transition: max-height 0.6s ease,
+                padding 0.6s ease,
+                opacity 0.45s ease,
+                visibility 0.6s;
+}
+/* Açıq vəziyyət */
+.inci-faq-answer[style*="block"] {
+    max-height: 300px;
+    padding: 12px 20px 16px;
+    opacity: 1;
+    visibility: visible;
+    border-top-width: 1px;
 }
 
 /* 5. CTA Section */
