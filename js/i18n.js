@@ -52,7 +52,7 @@ const translations = {
     "footer.city": "Bakı, Azərbaycan",
 
     /* ===================== FASAD SƏHİFƏSİ ===================== */
-    "fs.title": "İnci Group | Eksklyuziv Fasad Həlləri & Eksteryer Dizayn",
+    "fs.title": "İnci Group | Eksklüziv Fasad Həlləri & Eksteryer Dizayn",
 
     /* HERO */
     "fs.hero.badge": "Eksklyuziv Eksteryer Və Fasad İşləri",
@@ -81,7 +81,7 @@ const translations = {
     "fs.svc.2.text": "Milli və Avropa arxitekturasına uyğun bədii daş oymaları, karnizlər, sütunlar və zamansız aqlay örtükləri.",
     "fs.svc.3.tag": "Enerji Qənaəti",
     "fs.svc.3.title": "Termo-İzolyasiya",
-    "fs.svc.3.text": "Daş yunu və penalist izolyasiya sistemləri ilə yayda sərin, qışda isti saxlayan funksional \"İsti Fasad\".",
+    "fs.svc.3.text": "Daş yunu və penoplast izolyasiya sistemləri ilə yayda sərin, qışda isti saxlayan funksional \"İsti Fasad\".",
     "fs.svc.4.tag": "Arxitektura",
     "fs.svc.4.title": "Arxitektur İşıqlandırma",
     "fs.svc.4.text": "Gecə saatlarında binanın fərdi cizgilərini ön plana çıxaran IP67 suya dözümlü LED & Spot işıqlandırma.",
@@ -101,15 +101,15 @@ const translations = {
      /* VİDEO */
     "fs.vid.label": "Video Təqdimatlar",
     "fs.vid.title": "Fasad Materialları Video İcmalları",
-    "fs.vid.text": "Kerəmoqranit və alkopan fasad sistemləri ilə real işlərimiz üzərindən tanış olun, fərqləri öz gözünüzlə görün.",
-    "fs.vid.1.place": "Kerəmoqranit Fasad",
-    "fs.vid.1.title": "Kerəmoqranit Fasad Sistemi",
-    "fs.vid.1.text": "Dayanıqlı, aşınmaya davamlı və uzun illər rəngini itirməyən kerəmoqranit ilə təbii daş görünüşlü fasad həlli.",
+    "fs.vid.text": "Keramoqranit və alkopan fasad sistemləri ilə real işlərimiz üzərindən tanış olun, fərqləri öz gözünüzlə görün.",
+    "fs.vid.1.place": "Keramoqranit Fasad",
+    "fs.vid.1.title": "Keramoqranit Fasad Sistemi",
+    "fs.vid.1.text": "Dayanıqlı, aşınmaya davamlı və uzun illər rəngini itirməyən keramoqranit ilə təbii daş görünüşlü fasad həlli.",
     "fs.vid.2.place": "Alkopan Fasad",
     "fs.vid.2.title": "Alkopan Fasad Sistemi",
     "fs.vid.2.text": "Yüngül, müasir və sürətli quraşdırılan alüminium kompozit panellə zərif və modern fasad görünüşü.",
     "fs.vid.3.place": "Müqayisə",
-    "fs.vid.3.title": "Kerəmoqranit və Alkopan: Fərq nədir?",
+    "fs.vid.3.title": "Keramoqranit və Alkopan: Fərq nədir?",
     "fs.vid.3.text": "Hansı material sizin layihəniz üçün daha uyğundur? Görünüş, dayanıqlılıq və qiymət baxımından fərqləri qısa izah edirik.",
 
     /* MATERİALLAR */
@@ -131,7 +131,7 @@ const translations = {
     "fs.proc.1.title": "Ölçü Və Konsultasiya",
     "fs.proc.1.text": "Mühəndislərimiz ünvana gələrək lazer ölçmə işləri aparır və binanın mövcud vəziyyətini analiz edir.",
     "fs.proc.2.title": "3D Vizualizasiya",
-    "fs.proc.2.text": "Arxitektorlarımız tərəfindən villanın gecə və gündüz görünüşünün fotorealistik 3D modeli hazırlanır.",
+    "fs.proc.2.text": "Memarlarımız tərəfindən villanın gecə və gündüz görünüşünün fotorealistik 3D modeli hazırlanır.",
     "fs.proc.3.title": "Montaj Və İzolyasiya",
     "fs.proc.3.text": "Sertifikatlı ustalarımız tərəfindən termo-izolyasiya vurulur və fasad örtükləri montaj olunur.",
     "fs.proc.4.title": "Zəmanətli Təhvil",
@@ -243,7 +243,7 @@ const translations = {
     "minimalist.kitchen.alt1": "Mətbəx modeli 1",
     "minimalist.kitchen.alt2": "Mətbəx modeli 2",
     "minimalist.kitchen.title": "Mətbəx dizaynı",
-    "minimalist.kitchen.text": "Erqonomik planlama, keyfiyyətli materiallar və estetik görünüşün mükəmməl vəhdəti. Ağıllı saxlama sistemləri və davamlı dəzgah üstü seçimləri ilə mətbəxinizdə rahat və zövqlü mühit yaradırıq.",
+    "minimalist.kitchen.text": "Erqonomik planlama, keyfiyyətli materiallar və estetik görünüşün mükəmməl vəhdəti. Ağıllı saxlama sistemləri və davamlı dəzgahüstü seçimləri ilə mətbəxinizdə rahat və zövqlü mühit yaradırıq.",
 
     /* SANUZEL */
     "minimalist.bathroom.alt1": "Sanuzel modeli 1",
@@ -270,7 +270,7 @@ const translations = {
     "modern.next": "Növbəti şəkil",
 
     "modern.livingTitle": "Qonaq otağı dizaynı",
-    "modern.livingText": "Geniş məkan hissiyyatı, modern mebel formaları və xüsusi işıqlandırma ssenariləri. Zövqlü rəng palitrası, aksent divar həlləri və keyfiyyətli tekstil seçimləri ilə qonaq otağınızda zərif və müasir atmosfer yaradırıq.",
+    "modern.livingText": "Geniş məkan hissi, modern mebel formaları və xüsusi işıqlandırma ssenariləri. Zövqlü rəng palitrası, aksent divar həlləri və keyfiyyətli tekstil seçimləri ilə qonaq otağınızda zərif və müasir atmosfer yaradırıq.",
 
     "modern.livingAlt1": "Qonaq otağı modeli 1",
     "modern.livingAlt2": "Qonaq otağı modeli 2",
@@ -335,7 +335,7 @@ const translations = {
     "neoclassic.next": "Növbəti şəkil",
 
     "neoclassic.livingTitle": "Neoklassik Qonaq otağı dizaynı",
-    "neoclassic.livingText": "Zərif çıraqlar, simmetrik xətlər və nəfis dekorativ moldinq həlləri. Müasir komfortla klassik understated lüksün mükəmməl vəhdəti, zəngin teksturalar və zamansız estetik atmosfer yaradırıq.",
+    "neoclassic.livingText": "Zərif çıraqlar, simmetrik xətlər və nəfis dekorativ moldinq həlləri. Müasir komfortla klassik lüksün mükəmməl vəhdəti, zəngin teksturalar və zamansız estetik atmosfer yaradırıq.",
 
     "neoclassic.livingAlt1": "Neoklassik qonaq otağı modeli 1",
     "neoclassic.livingAlt2": "Neoklassik qonaq otağı modeli 2",
@@ -349,14 +349,14 @@ const translations = {
     "neoclassic.bedroomAlt3": "Neoklassik yataq otağı modeli 3",
 
     "neoclassic.kitchenTitle": "Neoklassik Mətbəx dizaynı",
-    "neoclassic.kitchenText": "Çərçivəli (frezerli) mebel qapaqları, mərkəzi ada və zərif mərmər fakturaları. Müasir ergonomika ilə klassik detalların ahəngi, keyfiyyətli furnitura və estetik işıqlandırma ilə mətbəxinizdə lüks mühit yaradırıq.",
+    "neoclassic.kitchenText": "Çərçivəli (frezerli) mebel qapaqları, mərkəzi ada və zərif mərmər fakturaları. Müasir erqonomika ilə klassik detalların ahəngi, keyfiyyətli furnitura və estetik işıqlandırma ilə mətbəxinizdə lüks mühit yaradırıq.",
 
     "neoclassic.kitchenAlt1": "Neoklassik mətbəx modeli 1",
     "neoclassic.kitchenAlt2": "Neoklassik mətbəx modeli 2",
     "neoclassic.kitchenAlt3": "Neoklassik mətbəx modeli 3",
 
     "neoclassic.bathroomTitle": "Neoklassik Sanuzel dizaynı",
-    "neoclassic.bathroomText": "İş mühitini həm nüfuzlu, həm də rahat edən kabinet dizaynları. Masa, kitab rəfləri və saxlama sistemləri erqonomik şəkildə yerləşdirilir.",
+    "neoclassic.bathroomText": "Zərif moldinqlər, mərmər fakturalı səthlər və klassik formalı santexnika. Çərçivəli güzgülər, yumşaq işıqlandırma və funksional saxlama həlləri ilə sanuzelinizdə lüks və rahat mühit yaradırıq.",
 
     "neoclassic.bathroomAlt1": "Neoklassik sanuzel modeli 1",
     "neoclassic.bathroomAlt2": "Neoklassik sanuzel modeli 2",
@@ -405,7 +405,7 @@ const translations = {
     "classic.livingAlt6": "Klassik qonaq otağı, model 6",
 
     "classic.bedroomTitle": "Klassik yataq otağı dizaynı",
-    "classic.bedroomText": "Oymalı taxta başlıqlı lüks yataq, nəfis kapitonedən detallar və ipək tekstil seçimləri. Zərif çilçıraqlar, klassik komod və simmetrik kompozisiya ilə yataq otağınızda əzəmətli, sakit və saray üslubunda istirahət mühiti yaradırıq.",
+    "classic.bedroomText": "Oymalı taxta başlıqlı lüks yataq, nəfis kapitone detallar və ipək tekstil seçimləri. Zərif çilçıraqlar, klassik komod və simmetrik kompozisiya ilə yataq otağınızda əzəmətli, sakit və saray üslubunda istirahət mühiti yaradırıq.",
 
     "classic.bedroomAlt1": "Klassik yataq otağı, model 1",
     "classic.bedroomAlt2": "Klassik yataq otağı, model 2",
@@ -421,7 +421,7 @@ const translations = {
     "classic.corridorAlt4": "Klassik dəhliz, model 4",
 
     "classic.kitchenTitle": "Klassik mətbəx dizaynı",
-    "classic.kitchenText": "Təbii ağacdan oymalı fasadlar, patin detalları və təbii daş dəzgahüstü panellər. Vitrajlı üst şkaflar, professional klassik bişirmə zonası və kristal çilçıraqlar ilə mətbəxinizdə əzəmətli, zəngin və zamansız bir mühit yaradırıq.",
+    "classic.kitchenText": "Təbii ağacdan oymalı fasadlar, patin detalları və təbii daş dəzgahüstü panellər. Vitrajlı üst şkaflar, peşəkar klassik bişirmə zonası və kristal çilçıraqlar ilə mətbəxinizdə əzəmətli, zəngin və zamansız bir mühit yaradırıq.",
 
     "classic.kitchenAlt1": "Klassik mətbəx, model 1",
     "classic.kitchenAlt2": "Klassik mətbəx, model 2",
@@ -502,7 +502,7 @@ const translations = {
     "home.about.caption": "Müasir yemək zonası — yaşayış kompleksi layihəsi",
     "home.about.videoAria": "Müasir yemək zonası — İNCİ BAROCCO layihəsi",
     "home.about.p1": "İNCİ GROUP təmir və dizayn şirkətidir. Bizim üçün interyer sadəcə divar, döşəmə və tavan deyil — zövqünüzü xarakterizə edən məkandır.",
-    "home.about.p2": "Konsepsiyadan açar təhvilə qədər bütün prosesi öz üzərimizə götürürük: layihələndirmə, 3D vizuallaşdırma, təmir, təchizat və müəllif nəzarəti və s.",
+    "home.about.p2": "Konsepsiyadan açar təhvilə qədər bütün prosesi öz üzərimizə götürürük: layihələndirmə, 3D vizuallaşdırma, təmir, təchizat, müəllif nəzarəti və s.",
     "home.about.stat1": "Çoxsaylı tamamlanmış layihə",
     "home.about.stat2": "İllik təcrübə",
     "home.about.stat3": "Nəfərlik komanda",
@@ -567,7 +567,7 @@ const translations = {
     "home.tab.other": "7. Digər üslublar",
 
     "home.svc.label": "Xidmətlər",
-    "home.svc.title": "Başdan-sona <em>tək məsuliyyət</em>",
+    "home.svc.title": "Başdan sona <em>tək məsuliyyət</em>",
     "home.svc.1.name": "İnteryer dizayn layihələndirməsi",
     "home.svc.1.desc": "Konsepsiya, planlaşdırma, 3D vizuallaşdırma və işçi sənədlər",
     "home.svc.2.name": "Açar təhvil",
@@ -580,11 +580,11 @@ const translations = {
     "home.quote.aria": "Deviz",
 
     "home.craft.label": "Sənətkarlıq",
-    "home.craft.title": "Əl işi, <em>millimetr</em>",
+    "home.craft.title": "Əl işi, <em>millimetr dəqiqliyi</em>",
     "home.craft.p1": "Dekorativ panellərdən gizli işıqlandırma həllərinə, təbii mərmərdən taxta detallarına qədər hər seçim estetik bütövlük və yüksək keyfiyyət prinsipi ilə həyata keçirilir. Peşəkar komandamız hər mərhələdə layihənin dizayn konsepsiyasına, texniki dəqiqliyinə və ən incə detallarına xüsusi diqqət yetirir.",
     "home.craft.p2": "Nəticə: kataloqdan yox, xarakterdən danışan interyer.",
     "home.craft.videoAria": "Divar nişində LED lenta montajı",
-    "home.craft.imgAlt": "Bürünc inlay ilə mərmər lövhənin quraşdırılması",
+    "home.craft.imgAlt": "Bürünc işləmə ilə mərmər lövhənin quraşdırılması",
     "home.studio.label": "Dizayn studiyamızdan",
     "home.studio.text": "Material, işıq və proporsiya — layihə masada başlayır.",
 
@@ -967,7 +967,7 @@ const translations = {
     "neoclassic.kitchenAlt3": "Неоклассическая кухня, модель 3",
 
     "neoclassic.bathroomTitle": "Дизайн ванной комнаты в неоклассическом стиле",
-    "neoclassic.bathroomText": "Дизайн кабинета, который делает рабочее пространство одновременно солидным и комфортным. Стол, книжные полки и системы хранения размещаются с учётом эргономики.",
+    "neoclassic.bathroomText": "Изящные молдинги, поверхности с мраморной фактурой и сантехника классических форм. Зеркала в рамах, мягкое освещение и функциональные системы хранения создают в вашей ванной комнате роскошную и комфортную атмосферу.",
 
     "neoclassic.bathroomAlt1": "Неоклассическая ванная комната, модель 1",
     "neoclassic.bathroomAlt2": "Неоклассическая ванная комната, модель 2",
